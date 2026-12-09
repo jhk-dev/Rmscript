@@ -1,12 +1,12 @@
 # Rent Manager Script Function Index
 
 One line per function: name — syntax(es) by class — short description — detail page (if one exists).
-Generated from guide/Functions.md (the full catalog, which also lists per-class descriptions, warnings and related preferences).
+Generated from guide-Functions.md (the full catalog, which also lists per-class descriptions, warnings and related preferences).
 Grep this file first, e.g. `grep -i "balance" function-index.md`.
 
 ## Core functions
 
-- **Abs** — `[System.Abs()]` — Displays the absolute value of the given numeric value or the value returned by another script function. → functions/Abs.md
+- **Abs** — `[System.Abs()]` — Displays the absolute value of the given numeric value or the value returned by another script function. → functions-a-c.md § "Abs Function (Script)"
 - **Account Name** — `[Tenant().AccountName]` — Displays the full name on the tenant's account.
 - **Account Number** — `[Tenant().AccountNumber]`; `[Vendor().AccountNumber]` — Displays the system-generated Account Number in the tenant's scoreboard.
 - **Action** — `[Violation().Stage().Action]` — Displays the text of the action defined in the Internal Actions field for the violation stage of the violation.
@@ -14,92 +14,92 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Active End Date** — `[Tenant().ActiveEndDate]` — Displays the Move Out date on the tenant's details page on the Leases tile.
 - **Active Start Date** — `[Tenant().ActiveStartDate]` — Displays the Move In date on the tenant's details page on the Leases tile.
 - **Additional Insured** — `[Tenant().Lease().Insurance().AdditionalInsured]` — Displays a comma separated list containing the names entered as the Additional Insured on the insurance policy.
-- **Additional Recurring** — `[Prospect.RentQuotes().AdditionalRecurring()]` — Displays the total of all selected recurring charges in the rent quote and any included other rentable items (ORIs), excluding the Rent amount. → functions/Additional-Recurring.md
+- **Additional Recurring** — `[Prospect.RentQuotes().AdditionalRecurring()]` — Displays the total of all selected recurring charges in the rent quote and any included other rentable items (ORIs), excluding the Rent amount. → functions-a-c.md § "Additional Recurring Function (Script)"
 - **Address Count** — `[Class().Contact().AddressCount]`; `[Owner().AddressCount]`; `[OwnerProspect().AddressCount]`; `[Property().AddressCount]`; `[Prospect.AddressCount]`; `[Class().PrimaryOwner.AddressCount]` (+more) — Displays the total number of addresses entered on the View Contacts pop-up.
 - **Adjusted Principal** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).AdjustedPrincipal]` — Displays—for the most recent preexisting loan that was established prior to being tracked and managed in Rent Manager 12—the outstanding remaining principal as it displays in the Adjusted Principal field in the loan’s sc
 - **Adjusted Start Date** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).AdjustedStartDate]` — Displays—for the most recent preexisting loan that was established prior to being tracked and managed in Rent Manager 12—the projected date of the first payment to be collected as it displays in the Adjusted Start Date f
-- **Adjustment Amount** — `[Tenant().Lease().CAMExpenseAdjustment().AdjustmentAmount()]` — Displays the dollar amount in the Adj. → functions/Adjustment-Amount.md
-- **Adjustment Date** — `[Tenant().Lease().CAMExpenseAdjustment().AdjustmentDate()]` — Displays the date in the Adj. → functions/Adjustment-Date.md
-- **Adjustment List** — `[Tenant().Lease().CAMExpenseAdjustment().AdjustmentList()]` — Displays a detailed list of all CAM expense adjustments applied to the lease, including the reference number, type, GL account, date, amount, and notes. → functions/Adjustment-List.md
+- **Adjustment Amount** — `[Tenant().Lease().CAMExpenseAdjustment().AdjustmentAmount()]` — Displays the dollar amount in the Adj. → functions-a-c.md § "Adjustment Amount Function (Script)"
+- **Adjustment Date** — `[Tenant().Lease().CAMExpenseAdjustment().AdjustmentDate()]` — Displays the date in the Adj. → functions-a-c.md § "Adjustment Date Function (Script)"
+- **Adjustment List** — `[Tenant().Lease().CAMExpenseAdjustment().AdjustmentList()]` — Displays a detailed list of all CAM expense adjustments applied to the lease, including the reference number, type, GL account, date, amount, and notes. → functions-a-c.md § "Adjustment List Function (Script)"
 - **Adults** — `[Class().Reservation(ReservationCount - 1).Adults]` — Displays the # of Adults listed on the most recent reservation.
 - **Age** — `[Class().Contact().Age]`; `[Tenant().ContactByType().Age]`; `[Tenant().Pet().Age]` — Displays the age of the contact based on the Birthday field.
 - **Agent Email** — `[Class().Marketing.AgentEmail]` — Displays the leasing agent's Email Address as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Agent First Name** — `[Class().Marketing.AgentFirstName]` — Displays the leasing agent's First Name as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Agent Last Name** — `[Class().Marketing.AgentLastName]` — Displays the leasing agent's Last Name as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Agent Phone** — `[Class().Marketing.AgentPhone]` — Displays the leasing agent's Phone Number as entered in the Marketing Setup pop-up's Advanced Settings.
-- **Aggregate Budget Value** — `[Job().AggregateBudgetValue()]`; `[Property().AggregateBudgetValue()]` — Displays job-level financial data related to the budget of the selected job. → functions/Aggregate-Budget-Value.md
-- **Aggregate Chart Value** — `[Asset().AggregateChartValue()]`; `[Job().AggregateChartValue()]`; `[Property().AggregateChartValue()]`; `[Unit().AggregateChartValue()]` — Displays asset-level financial data related to the selected asset based on the specified general ledger (GL) account number and field. → functions/Aggregate-Chart-Value.md
-- **Allowed To Enter** — `[ServiceManager().AllowedToEnter()]` — Displays whether the service issue has the Allowed to Enter field checked. → functions/Allowed-to-Enter.md
+- **Aggregate Budget Value** — `[Job().AggregateBudgetValue()]`; `[Property().AggregateBudgetValue()]` — Displays job-level financial data related to the budget of the selected job. → functions-a-c.md § "Aggregate Budget Value Function (Script)"
+- **Aggregate Chart Value** — `[Asset().AggregateChartValue()]`; `[Job().AggregateChartValue()]`; `[Property().AggregateChartValue()]`; `[Unit().AggregateChartValue()]` — Displays asset-level financial data related to the selected asset based on the specified general ledger (GL) account number and field. → functions-a-c.md § "Aggregate Chart Value Function (Script)"
+- **Allowed To Enter** — `[ServiceManager().AllowedToEnter()]` — Displays whether the service issue has the Allowed to Enter field checked. → functions-a-c.md § "Allowed to Enter Function (Script)"
 - **Amount** — `[Violation().Stage().Amount]` — Displays the amount of the fine assessed, as defined in the Charge field for the violation stage of the violation.
-- **Amount Charged** — `[Class().FinancialProperty.AmountCharged()]`; `[Property().AmountCharged()]` — Displays the total amount of charges posted on a specified date for the asset's financial property. → functions/Amount-Charged.md
-- **Amount Paid** — `[Class().FinancialProperty.AmountPaid()]`; `[Property().AmountPaid()]` — Displays the total amount paid by tenants at the asset's financial property for a specified date. → functions/Amount-Paid.md
+- **Amount Charged** — `[Class().FinancialProperty.AmountCharged()]`; `[Property().AmountCharged()]` — Displays the total amount of charges posted on a specified date for the asset's financial property. → functions-a-c.md § "Amount Charged Function (Script)"
+- **Amount Paid** — `[Class().FinancialProperty.AmountPaid()]`; `[Property().AmountPaid()]` — Displays the total amount paid by tenants at the asset's financial property for a specified date. → functions-a-c.md § "Amount Paid Function (Script)"
 - **Annual Income** — `[Class().Contact().AnnualIncome]`; `[Tenant().ContactByType().AnnualIncome]`; `[Class().Contact().Screening.AnnualIncome]` — Displays the Annual Income of the contact as entered on the View Contacts pop-up.
 - **Applicant Type** — `[Class().Contact().Screening.ApplicantType]`; `[Class().Contact().IncomeVerification.ApplicantType]` — Displays the applicant type for the contact as listed in the screening.
 - **Application Date** — `[OwnerProspect().ApplicationDate]`; `[Prospect.ApplicationDate]` — Displays the Application Date entered into the Lead Information tile for the owner prospect.
 - **Arrival Date** — `[Class().Reservation(ReservationCount - 1).ArrivalDate]` — Displays the Arrival date listed on the most recent reservation entered.
-- **Ask** — `[System.Ask()]` — Asks the Rent Manager user a question and collects the response. → functions/Ask.md
+- **Ask** — `[System.Ask()]` — Asks the Rent Manager user a question and collects the response. → functions-a-c.md § "Ask Function (Script)"
 - **Asset Count** — `[Class().FinancialProperty.AssetCount]`; `[Property().AssetCount]`; `[Unit().AssetCount]` — Displays the total number of assets with the same financial property as the selected asset.
 - **Asset ID** — `[Asset().AssetID]` — Displays the system-generated identification number for the asset.
-- **Asset Image** — `[Class().Asset().AssetImage()]` — Displays an image uploaded to the asset's Images tile. → functions/Asset-Image.md
+- **Asset Image** — `[Class().Asset().AssetImage()]` — Displays an image uploaded to the asset's Images tile. → functions-a-c.md § "Asset Image Function (Script)"
 - **Asset List** — `[Class().FinancialProperty.AssetList]`; `[Property().AssetList]`; `[Unit().AssetList]` — Displays a list of asset names (separated by commas) with the same financial property as the selected asset.
-- **Assigned Closed Date** — `[ServiceManager().AssignedClosedDate()]` — Displays either the Closed date of the service issue that was either most recently entered by a user or the original Closed date (if the user has not changed it). → functions/Assigned-Closed-Date.md
-- **Assigned Open Date** — `[ServiceManager().AssignedOpenDate()]` — Displays either the Opened date of the service issue that was either most recently entered by a user or the original Opened date (if the user has not changed it). → functions/Assigned-Open-Date.md
-- **Assignee** — `[ServiceManager().Assignee()]` — Displays the user selected in the Assigned To User field on the Issue details page. → functions/Assignee.md
+- **Assigned Closed Date** — `[ServiceManager().AssignedClosedDate()]` — Displays either the Closed date of the service issue that was either most recently entered by a user or the original Closed date (if the user has not changed it). → functions-a-c.md § "Assigned Closed Date Function (Script)"
+- **Assigned Open Date** — `[ServiceManager().AssignedOpenDate()]` — Displays either the Opened date of the service issue that was either most recently entered by a user or the original Opened date (if the user has not changed it). → functions-a-c.md § "Assigned Open Date Function (Script)"
+- **Assignee** — `[ServiceManager().Assignee()]` — Displays the user selected in the Assigned To User field on the Issue details page. → functions-a-c.md § "Assignee Function (Script)"
 - **Auto Fill Checks** — `[Vendor().AutoFillChecks]` — Displays True if Auto-Fill Check/Bill Information is checked on the vendor's Bill Settings tile and False if unchecked.
-- **Availability** — `[Unit().Availability()]` — | | | --- | |   Displays unit availability data for the selected field. → functions/Availability.md
-- **Available** — `[Unit().Available()]` — Displays True if the unit is available and False if it is not available. → functions/Available.md
-- **Available Unit Count** — `[Class().FinancialProperty.AvailableUnitCount()]`; `[Property().AvailableUnitCount()]` — Displays the total number of available units at the asset's financial property. → functions/Available-Unit-Count.md
-- **Available Unit List** — `[Class().FinancialProperty.AvailableUnitList()]`; `[Property().AvailableUnitList()]` — Displays a list of names (separated by commas) of every available unit at the asset's financial property. → functions/Available-Unit-List.md
-- **Balance** — `[Owner().Balance()]`; `[Class().PrimaryOwner.Balance()]`; `[Tenant().Lease().Balance()]`; `[Tenant().Balance()]`; `[Vendor().Balance()]` — Displays the owner's account balance as of a specified date. → functions/Balance.md
-- **Balance** — `[Class().Reservation(ReservationCount - 1).Balance]` — Displays the total of any remaining open charges for the most recent reservation. → functions/Balance.md
+- **Availability** — `[Unit().Availability()]` — | | | --- | |   Displays unit availability data for the selected field. → functions-a-c.md § "Availability Function (Script)"
+- **Available** — `[Unit().Available()]` — Displays True if the unit is available and False if it is not available. → functions-a-c.md § "Available Function (Script)"
+- **Available Unit Count** — `[Class().FinancialProperty.AvailableUnitCount()]`; `[Property().AvailableUnitCount()]` — Displays the total number of available units at the asset's financial property. → functions-a-c.md § "Available Unit Count Function (Script)"
+- **Available Unit List** — `[Class().FinancialProperty.AvailableUnitList()]`; `[Property().AvailableUnitList()]` — Displays a list of names (separated by commas) of every available unit at the asset's financial property. → functions-a-c.md § "Available Unit List Function (Script)"
+- **Balance** — `[Owner().Balance()]`; `[Class().PrimaryOwner.Balance()]`; `[Tenant().Lease().Balance()]`; `[Tenant().Balance()]`; `[Vendor().Balance()]` — Displays the owner's account balance as of a specified date. → functions-a-c.md § "Balance Function (Script)"
+- **Balance** — `[Class().Reservation(ReservationCount - 1).Balance]` — Displays the total of any remaining open charges for the most recent reservation. → functions-a-c.md § "Balance Function (Script)"
 - **Balance 1099** — `[Vendor().Balance1099]` — Displays the YTD 1099 Balance, which can be entered by clicking the YTD Balances button on the Tax Information tile for the vendor.
 - **Balance Due Date** — `[Class().Reservation(ReservationCount - 1).BalanceDueDate]` — Displays the date the remaining balance is due for the most recent reservation.
-- **Bank Balance** — `[Owner().BankBalance()]`; `[Class().PrimaryOwner.BankBalance()]` — Displays the total balance of the owner's bank account(s) as displayed in the Balance field on the owner's scoreboard. → functions/Bank-Balance.md
+- **Bank Balance** — `[Owner().BankBalance()]`; `[Class().PrimaryOwner.BankBalance()]` — Displays the total balance of the owner's bank account(s) as displayed in the Balance field on the owner's scoreboard. → functions-a-c.md § "Bank Balance Function (Script)"
 - **Billing Name 1** — `[Class().FinancialProperty.BillingName1]`; `[Property().BillingName1]` — Displays the Billing Name 1 field as entered on the Other Information tile for the asset's financial property.
 - **Billing Name 2** — `[Class().FinancialProperty.BillingName2]`; `[Property().BillingName2]` — Displays the Billing Name 2 field as entered on the Other Information tile for the asset's financial property.
 - **Birth Date** — `[Class().Contact().BirthDate]`; `[Tenant().ContactByType().BirthDate]`; `[Class().Contact().Screening.BirthDate]`; `[Class().Contact().IncomeVerification.BirthDate]` — Displays the contact's Birthday as entered on the View Contacts pop-up.
-- **Board Member List** — `[Class().FinancialProperty.BoardMemberList()]`; `[Property().BoardMemberList()]` — Displays the full name of every board member at the asset's financial property. → functions/Board-Member-List.md
-- **Board Member Status** — `[Class().Contact().BoardMemberStatus()]` — Displays whether or not the association board member is currently active, was active, or will be active. → functions/Board-Member-Status.md
-- **Board Role** — `[Class().Contact().BoardRole()]` — Displays the role of the association board member. → functions/Board-Role.md
-- **Board Term End** — `[Class().Contact().BoardTermEnd()]` — Displays the term end date of the association board member. → functions/Board-Term-End.md
-- **Board Term Start** — `[Class().Contact().BoardTermStart()]` — Displays the term start date of the association board member. → functions/Board-Term-Start.md
+- **Board Member List** — `[Class().FinancialProperty.BoardMemberList()]`; `[Property().BoardMemberList()]` — Displays the full name of every board member at the asset's financial property. → functions-a-c.md § "Board Member List Function (Script)"
+- **Board Member Status** — `[Class().Contact().BoardMemberStatus()]` — Displays whether or not the association board member is currently active, was active, or will be active. → functions-a-c.md § "Board Member Status Function (Script)"
+- **Board Role** — `[Class().Contact().BoardRole()]` — Displays the role of the association board member. → functions-a-c.md § "Board Role Function (Script)"
+- **Board Term End** — `[Class().Contact().BoardTermEnd()]` — Displays the term end date of the association board member. → functions-a-c.md § "Board Term End Function (Script)"
+- **Board Term Start** — `[Class().Contact().BoardTermStart()]` — Displays the term start date of the association board member. → functions-a-c.md § "Board Term Start Function (Script)"
 - **Booking Date** — `[Class().Reservation(ReservationCount - 1).BookingDate]` — Displays the date of the most recently created reservation in Rent Manager.
 - **Breed** — `[Tenant().Pet().Breed]` — Displays the Breed of the pet entered on the tenant or prospect's details page on the Pets tile.
-- **Budget Comment** — `[Job().BudgetComment]`; `[Property().BudgetComment()]` — Displays the Comment entered on the job's Budget pop-up. → functions/Budget-Comment.md
-- **Budget Value** — `[Job().BudgetValue()]`; `[Property().BudgetValue()]` — Displays the value entered on the job's Budget pop-up, based on the specified GL account number and field. → functions/Budget-Value.md
-- **Calc 1099 Checks** — `[Vendor().Calc1099Checks()]` — Displays the calculated 1099 check balance as of a specified date for the vendor. → functions/Calc-1099-Checks.md
-- **Calculated Square Footage** — `[Class().FinancialProperty.CalculatedSquareFootage()]`; `[Property().CalculatedSquareFootage()]` — Displays the total Square Footage of all active units at the asset's financial property. → functions/Calculated-Square-Footage.md
+- **Budget Comment** — `[Job().BudgetComment]`; `[Property().BudgetComment()]` — Displays the Comment entered on the job's Budget pop-up. → functions-a-c.md § "Budget Comment Function (Script)"
+- **Budget Value** — `[Job().BudgetValue()]`; `[Property().BudgetValue()]` — Displays the value entered on the job's Budget pop-up, based on the specified GL account number and field. → functions-a-c.md § "Budget Value Function (Script)"
+- **Calc 1099 Checks** — `[Vendor().Calc1099Checks()]` — Displays the calculated 1099 check balance as of a specified date for the vendor. → functions-a-c.md § "Calc 1099 Checks Function (Script)"
+- **Calculated Square Footage** — `[Class().FinancialProperty.CalculatedSquareFootage()]`; `[Property().CalculatedSquareFootage()]` — Displays the total Square Footage of all active units at the asset's financial property. → functions-a-c.md § "Calculated Square Footage Function (Script)"
 - **Car** — `[Class().Contact().Car]`; `[Tenant().ContactByType().Car]` — Displays the Vehicle as entered on the contact's View Contacts pop-up.
 - **Case Number** — `[Tenant().Eviction().CaseNumber]` — Displays the court-assigned number for the tenant's eviction case.
 - **CashPay Account Number** — `[Prospect.CashPayAccountNumber]`; `[Tenant().CashPayAccountNumber]` — Displays the CashPay account number assigned by Zego to the prospect.
-- **Category** — `[Vendor().Category]` — Displays the text entered in the Category field on the vendor's details page. → functions/Category.md
-- **Category** — `[ServiceManager().Category()]` — Displays the Category selected on the Details tile of the service issue. → functions/Category.md
+- **Category** — `[Vendor().Category]` — Displays the text entered in the Category field on the vendor's details page. → functions-a-c.md § "Category Function (Script)"
+- **Category** — `[ServiceManager().Category()]` — Displays the Category selected on the Details tile of the service issue. → functions-a-c.md § "Category Function (Script)"
 - **Category Description** — `[Violation().CategoryDescription]` — Displays the description of the violation category associated with the selected violation.
 - **Category Is Active** — `[Violation().CategoryIsActive]` — Displays True to indicate that the violation category of the selected violation is available for use, which is determined by a check in the Active field on Violation Categories page.
 - **Category Name** — `[Violation().CategoryName]` — Displays the name of the violation category associated with the selected violation.
 - **CCR Reference** — `[Violation().CCRReference]` — Displays the reference for the violation that precedes the text of the associated code as entered in the CC&R Reference field on the Violation details page.
-- **Charge List** — `[Class().Reservation(ReservationCount - 1).ChargeList()]` — Displays a list of charges found on the most recent reservation's Transaction tab. → functions/Charge-List.md
+- **Charge List** — `[Class().Reservation(ReservationCount - 1).ChargeList()]` — Displays a list of charges found on the most recent reservation's Transaction tab. → functions-a-c.md § "Charge List Function (Script)"
 - **Charge Type** — `[Violation().Stage().ChargeType]` — Displays the charge type of the fine as defined in the Charge Type field for the violation stage of the violation.
-- **Charges List** — `[Owner().ChargesList()]`; `[Class().PrimaryOwner.ChargesList()]`; `[Tenant().Lease().ChargesList()]`; `[Tenant().ChargesList()]` — Displays each charge linked to the selected owner within a specified date range. → functions/Charges-List.md
-- **Chart Value** — `[Asset().ChartValue()]`; `[Job().ChartValue()]`; `[Property().ChartValue()]`; `[Unit().ChartValue()]` — Displays the account data of the specified GL account number and its field. → functions/Chart-Value.md
+- **Charges List** — `[Owner().ChargesList()]`; `[Class().PrimaryOwner.ChargesList()]`; `[Tenant().Lease().ChargesList()]`; `[Tenant().ChargesList()]` — Displays each charge linked to the selected owner within a specified date range. → functions-a-c.md § "Charges List Function (Script)"
+- **Chart Value** — `[Asset().ChartValue()]`; `[Job().ChartValue()]`; `[Property().ChartValue()]`; `[Unit().ChartValue()]` — Displays the account data of the specified GL account number and its field. → functions-a-c.md § "Chart Value Function (Script)"
 - **Check Payee Name** — `[Vendor().CheckPayeeName]` — Displays the name to use when writing checks for the vendor, as entered in the Payee field on the General tile for the vendor.
 - **Checked In** — `[Class().Reservation(ReservationCount - 1).CheckedIn]` — Displays the guest check in status of the most recently entered reservation.
 - **Checked In Date** — `[Class().Reservation(ReservationCount - 1).CheckedInDate]` — Displays the date and time when Save was clicked upon completing the Check In Registration wizard on the most recent reservation.
-- **Checklist** — `[ServiceManager().Checklist()]` — Displays the Check List Items tile of the service issue. → functions/Checklist.md
-- **Checklist Count** — `[ServiceManager().ChecklistCount()]` — Displays the number of items on the Check List Items tile for the issue. → functions/Checklist-Count.md
+- **Checklist** — `[ServiceManager().Checklist()]` — Displays the Check List Items tile of the service issue. → functions-a-c.md § "Checklist Function (Script)"
+- **Checklist Count** — `[ServiceManager().ChecklistCount()]` — Displays the number of items on the Check List Items tile for the issue. → functions-a-c.md § "Checklist Count Function (Script)"
 - **Children** — `[Class().Reservation(ReservationCount - 1).Children]` — Displays the # of Children listed on the most recent reservation.
 - **City** — `[Class().Address().City]`; `[Class().Contact().Screening.City]`; `[Class().Contact().IncomeVerification.City]` — Displays the city of the default address for the specified class.
 - **City State Postal Code** — `[Class().Address().CityStatePostalCode]`; `[Class().Contact().Screening.CityStatePostalCode]`; `[Class().Contact().IncomeVerification.CityStatePostalCode]` — Displays the city, state, and postal code of the default address for the specified class.
-- **Close Date** — `[Tenant().Eviction().CloseDate]`; `[ServiceManager().CloseDate()]`; `[Violation().CloseDate]` — Displays the date that the tenant's eviction case was resolved. → functions/Close-Date.md
-- **Closed By** — `[ServiceManager().ClosedBy()]` — Displays the user who initially checked Close Date on the service issue in the Issue details page. → functions/Closed-By.md
+- **Close Date** — `[Tenant().Eviction().CloseDate]`; `[ServiceManager().CloseDate()]`; `[Violation().CloseDate]` — Displays the date that the tenant's eviction case was resolved. → functions-a-c.md § "Close Date Function (Script)"
+- **Closed By** — `[ServiceManager().ClosedBy()]` — Displays the user who initially checked Close Date on the service issue in the Issue details page. → functions-a-c.md § "Closed By Function (Script)"
 - **Closing Square Bracket** — `[System.ClosingSquareBracket]` — Inserts a new closing square bracket ] in the results at the location of the statement.
 - **Code** — `[Violation().Code]` — Displays the name of the individual violation code or rule for the selected violation.
 - **Code Group Name** — `[Violation().CodeGroupName]` — Displays the name of the violation code group for the selected violation.
 - **Color** — `[Tenant().Pet().Color]` — Displays the Color of the pet entered on the tenant or prospect's details page on the Pets tile.
-- **Column Value** — `[System.ColumnValue()]` — Allows columns in Report Writer to reference the results of another, previously-calculated column. → functions/Column-Value.md
-- **Commercial User Defined Field** — `[Tenant.Lease.CommercialUserDefinedField()]`; `[Tenant.Lease.Renewal(Tenant.Lease.LeaseRenewalCount() - 1).CommercialUserDefinedField()]` — Displays the information in the specified UDF for the tenant's commercial lease. → functions/Commercial-User-Defined-Field.md
-- **Committee Member List** — `[Class().FinancialProperty.CommitteeMemberList()]`; `[Property().CommitteeMemberList()]` — Displays the full name of every committee member at the asset's financial property. → functions/Committee-Member-List.md
-- **Committee Name** — `[Class().Contact().CommitteeName()]` — Displays the name of the committee to which the contact was added. → functions/Committee-Name.md
+- **Column Value** — `[System.ColumnValue()]` — Allows columns in Report Writer to reference the results of another, previously-calculated column. → functions-a-c.md § "Column Value Function (Script)"
+- **Commercial User Defined Field** — `[Tenant.Lease.CommercialUserDefinedField()]`; `[Tenant.Lease.Renewal(Tenant.Lease.LeaseRenewalCount() - 1).CommercialUserDefinedField()]` — Displays the information in the specified UDF for the tenant's commercial lease. → functions-a-c.md § "Commercial User-Defined Field Function (Script)"
+- **Committee Member List** — `[Class().FinancialProperty.CommitteeMemberList()]`; `[Property().CommitteeMemberList()]` — Displays the full name of every committee member at the asset's financial property. → functions-a-c.md § "Committee Member List Function (Script)"
+- **Committee Name** — `[Class().Contact().CommitteeName()]` — Displays the name of the committee to which the contact was added. → functions-a-c.md § "Committee Name Function (Script)"
 - **Company Code** — `[System.CompanyCode]` — Returns the Company Code for your database.
 - **Company City** — `[Class().Marketing.CompanyCity]` — Displays the company's City as entered on the Marketing Setup pop-up in the Contact Information section.
 - **Company Info** — `[Class().Marketing.CompanyInfo]` — Displays the Company Name as entered on the Marketing Setup pop-up in the Contact Information section.
@@ -108,71 +108,71 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Company Street Address** — `[Class().Marketing.CompanyStreetAddress]` — Displays the company's Street address as entered on the Marketing Setup pop-up in the Contact Information section.
 - **Company Website** — `[Class().Marketing.CompanyWebsite]` — Displays the Company Website as entered on the Marketing Setup pop-up in the Contact Information section.
 - **Company ZIP** — `[Class().Marketing.CompanyZIP]` — Displays the company's Postal Code as entered on the Marketing Setup pop-up in the Contact Information section.
-- **Compare** — `[System.Compare()]` — Compares the values of two text strings. → functions/Compare.md
+- **Compare** — `[System.Compare()]` — Compares the values of two text strings. → functions-a-c.md § "Compare Function (Script)"
 - **Comply Days Actual** — `[Violation().Stage().ComplyDaysActual]` — Displays the number of days the tenant has to remedy the violation before the violation is escalated to the next stage.
 - **Comply Days Original** — `[Violation().Stage().ComplyDaysOriginal]`; `[Violation().Stage().ComplyDaysActual]` — Displays the default number of days the tenant has to remedy the violation as originally entered in the Days to Comply field when the violation stage was established.
 - **Confirmation Number** — `[Class().Reservation(ReservationCount - 1).ConfirmationNumber]` — Displays the Confirmation # number listed on the most recent reservation.
-- **Contact Count** — `[Tenant().ContactCount()]`; `[Vendor().ContactCount()]` — Displays the total number of contacts associated with the tenant's account. → functions/Contact-Count.md
+- **Contact Count** — `[Tenant().ContactCount()]`; `[Vendor().ContactCount()]` — Displays the total number of contacts associated with the tenant's account. → functions-a-c.md § "Contact Count Function (Script)"
 - **Contact Email** — `[Class().Marketing.ContactEmail]` — Displays the Contact Email as entered on the Marketing Setup tab in the Contact Information section.
 - **Contact ID** — `[Class().Contact().ContactID]`; `[Tenant().ContactByType().ContactID]` — Displays the system-generated identification number of the contact.
-- **Contact List** — `[Tenant().ContactList()]`; `[Vendor().ContactList()]` — Displays the names of all contacts listed on the tenant's View Contacts pop-up. → functions/Contact-List.md
+- **Contact List** — `[Tenant().ContactList()]`; `[Vendor().ContactList()]` — Displays the names of all contacts listed on the tenant's View Contacts pop-up. → functions-a-c.md § "Contact List Function (Script)"
 - **Contact Phone** — `[Class().Marketing.ContactPhone]` — Displays the Contact Phone as entered on the Marketing Setup pop-up in the Contact Information section.
 - **Contract From** — `[Class().Ownership().ContractFrom]` — Displays the date the owner became a client of the management company for the ownership.
 - **Contract To** — `[Class().Ownership().ContractTo]` — Displays the date the owner stopped being a client of the management company for the ownership.
 - **Contribution Account Name** — `[Owner().ContributionAccountName]`; `[Class().PrimaryOwner.ContributionAccountName]` — Displays the Contribution Account entered on the Owner details page.
 - **Contribution Account Number** — `[Owner().ContributionAccountNumber]`; `[Class().PrimaryOwner.ContributionAccountNumber]` — Displays the GL account number for the owner's contribution account.
-- **Count** — `[Class().ServiceManager().Count()]`; `[Tenant().Lease().CAMExpenseAdjustment().Count()]` — Displays the number of service issues (both open and closed, by default) linked to an entity within a specified date range. → functions/Count.md
+- **Count** — `[Class().ServiceManager().Count()]`; `[Tenant().Lease().CAMExpenseAdjustment().Count()]` — Displays the number of service issues (both open and closed, by default) linked to an entity within a specified date range. → functions-a-c.md § "Count Function (Script)"
 - **Court Date** — `[Tenant().Eviction().CourtDate]` — Displays the date on which the tenant is due to appear in court to address the case.
-- **CRE Account** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREAccount()]` — Displays the GL Account No and account Name of the CRE Account located on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Account.md
-- **CRE Account Administrative Fee** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREAccountAdministrativeFee()]` — Displays the Administrative Fee % associated with the CRE Account located on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Account-Administrative-Fee.md
-- **CRE Account Pro Rata Share** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREAccountProRataShare()]` — Displays the Pro Rata Share % associated with the CRE Account located on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Account-Pro-Rata-Share.md
-- **CRE Charge Type** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeType()]` — Displays the Name of the Charge Type located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type.md
-- **CRE Charge Type Base Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeBaseAmount()]` — Displays the value of the Base Amount for the charge type located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-Base-Amount.md
-- **CRE Charge Type Base Term** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeBaseTerm()]` — Displays the Base Term for the charge type located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-Base-Term.md
-- **CRE Charge Type Base Year** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeBaseYear()]` — Displays the Base Year Start date for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-Base-Year.md
-- **CRE Charge Type Cap Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCapAmount()]` — Displays the value of the Cap Amount for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-Cap-Amount.md
-- **CRE Charge Type Cap Increase** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCapIncrease()]` — Displays the value of the % Cap Increase for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-Cap-Increase.md
-- **CRE Charge Type Cap Term** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCapTerm()]` — Displays the Cap Term for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-Cap-Term.md
+- **CRE Account** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREAccount()]` — Displays the GL Account No and account Name of the CRE Account located on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Account Function (Script)"
+- **CRE Account Administrative Fee** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREAccountAdministrativeFee()]` — Displays the Administrative Fee % associated with the CRE Account located on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Account Administrative Fee Function (Script)"
+- **CRE Account Pro Rata Share** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREAccountProRataShare()]` — Displays the Pro Rata Share % associated with the CRE Account located on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Account Pro Rata Share Function (Script)"
+- **CRE Charge Type** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeType()]` — Displays the Name of the Charge Type located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Function (Script)"
+- **CRE Charge Type Base Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeBaseAmount()]` — Displays the value of the Base Amount for the charge type located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Base Amount Function (Script)"
+- **CRE Charge Type Base Term** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeBaseTerm()]` — Displays the Base Term for the charge type located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Base Term Function (Script)"
+- **CRE Charge Type Base Year** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeBaseYear()]` — Displays the Base Year Start date for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Base Year Function (Script)"
+- **CRE Charge Type Cap Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCapAmount()]` — Displays the value of the Cap Amount for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Cap Amount Function (Script)"
+- **CRE Charge Type Cap Increase** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCapIncrease()]` — Displays the value of the % Cap Increase for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Cap Increase Function (Script)"
+- **CRE Charge Type Cap Term** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCapTerm()]` — Displays the Cap Term for the charge type located in the register on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type Cap Term Function (Script)"
 - **CRE Charge Type Count** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeCount]` — Displays the total number of charge types located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal.
-- **CRE Charge Type List** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeList()]` — Displays a list of all charge types and associated register data located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Charge-Type-List.md
+- **CRE Charge Type List** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREChargeTypeList()]` — Displays a list of all charge types and associated register data located on the Charge Type Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Charge Type List Function (Script)"
 - **CRE Default Administrative Fee** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREDefaultAdministrativeFee]` — Displays the Default Administrative Fee % on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal.
 - **CRE Default Pro Rata Share** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREDefaultProRataShare]` — Displays the Default Pro Rata Share % on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal.
-- **CRE Escalation Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationAmount()]` — Displays information found on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Escalation-Amount.md
-- **CRE Escalation Amount PSF** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationAmountPSF()]` — Displays information found on the Charge Escalations tab of the commercial tenant's most recent lease. → functions/CRE-Escalation-Amount-PSF.md
+- **CRE Escalation Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationAmount()]` — Displays information found on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Escalation Amount Function (Script)"
+- **CRE Escalation Amount PSF** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationAmountPSF()]` — Displays information found on the Charge Escalations tab of the commercial tenant's most recent lease. → functions-a-c.md § "CRE Escalation Amount PSF Function (Script)"
 - **CRE Escalation Charge Types** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationChargeTypes]` — Displays the Name and Description of the Charge Type included on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal.
-- **CRE Escalation Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationDate()]` — Displays the Escalation Date for the Charge Type included on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Escalation-Date.md
-- **CRE Escalation List** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationList()]` — Displays a list of all escalations and associated register data for all Charge Types on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Escalation-List.md
-- **CRE Escalation List Count** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationListCount()]` — Displays the total number of escalations on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal in Rent Manager 12. → functions/CRE-Escalation-List-Count.md
-- **CRE Next Escalation Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationAmount()]` — Displays the Amount of the next scheduled escalation for the Charge Type on the commercial tenant's most recent commercial lease renewal. → functions/CRE-Next-Escalation-Amount.md
-- **CRE Next Escalation Amount PSF** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationAmountPSF()]` — Displays the Amount / Sq. → functions/CRE-Next-Escalation-Amount-PSF.md
-- **CRE Next Escalation Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationDate()]` — Displays information found on the Charge Escalations tab of the commercial tenant's most recent commercial lease. → functions/CRE-Next-Escalation-Date.md
-- **CRE Previous Escalation Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREPreviousEscalationAmount()]` — Displays the Amount of the previous escalation for the Charge Type on the commercial tenant's most recent commercial lease renewal. → functions/CRE-Previous-Escalation-Amount.md
-- **CRE Previous Escalation Amount PSF** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREPreviousEscalationAmountPSF()]` — Displays the Amount/Sq. → functions/CRE-Previous-Escalation-Amount-PSF.md
-- **CRE Previous Escalation Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREPreviousEscalationDate()]` — Displays the Escalation Date of the previous escalation for the Charge Type on the commercial tenant's most recent commercial lease renewal. → functions/CRE-Previous-Escalation-Date.md
+- **CRE Escalation Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationDate()]` — Displays the Escalation Date for the Charge Type included on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Escalation Date Function (Script)"
+- **CRE Escalation List** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationList()]` — Displays a list of all escalations and associated register data for all Charge Types on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Escalation List Function (Script)"
+- **CRE Escalation List Count** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationListCount()]` — Displays the total number of escalations on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal in Rent Manager 12. → functions-a-c.md § "CRE Escalation List Count Function (Script)"
+- **CRE Next Escalation Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationAmount()]` — Displays the Amount of the next scheduled escalation for the Charge Type on the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Next Escalation Amount Function (Script)"
+- **CRE Next Escalation Amount PSF** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationAmountPSF()]` — Displays the Amount / Sq. → functions-a-c.md § "CRE Next Escalation Amount PSF Function (Script)"
+- **CRE Next Escalation Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationDate()]` — Displays information found on the Charge Escalations tab of the commercial tenant's most recent commercial lease. → functions-a-c.md § "CRE Next Escalation Date Function (Script)"
+- **CRE Previous Escalation Amount** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREPreviousEscalationAmount()]` — Displays the Amount of the previous escalation for the Charge Type on the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Previous Escalation Amount Function (Script)"
+- **CRE Previous Escalation Amount PSF** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREPreviousEscalationAmountPSF()]` — Displays the Amount/Sq. → functions-a-c.md § "CRE Previous Escalation Amount PSF Function (Script)"
+- **CRE Previous Escalation Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREPreviousEscalationDate()]` — Displays the Escalation Date of the previous escalation for the Charge Type on the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Previous Escalation Date Function (Script)"
 - **CRE Setup Count** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRESetupCount]` — Displays the total number of CRE accounts on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal.
-- **CRE Setup List** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRESetupList()]` — Displays the GL Account No and account Name, Pro Rata Share %, and Administrative Fee % for each CRE account on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions/CRE-Setup-List.md
-- **Create Date** — `[ServiceManager().CreateDate()]`; `[Tenant().CreateDate]`; `[Vendor().CreateDate]`; `[Violation().CreateDate]` — Displays the date and time on which the issue was created and first saved. → functions/Create-Date.md
-- **Current Balance** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).CurrentBalance()]` — Displays the principal balance of the tenant's loan. → functions/Current-Balance.md
+- **CRE Setup List** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRESetupList()]` — Displays the GL Account No and account Name, Pro Rata Share %, and Administrative Fee % for each CRE account on the CRE Setup tab of the commercial tenant's most recent commercial lease renewal. → functions-a-c.md § "CRE Setup List Function (Script)"
+- **Create Date** — `[ServiceManager().CreateDate()]`; `[Tenant().CreateDate]`; `[Vendor().CreateDate]`; `[Violation().CreateDate]` — Displays the date and time on which the issue was created and first saved. → functions-a-c.md § "Create Date Function (Script)"
+- **Current Balance** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).CurrentBalance()]` — Displays the principal balance of the tenant's loan. → functions-a-c.md § "Current Balance Function (Script)"
 - **Current Location** — `[System.CurrentLocation]` — Returns the name of the Rent Manager location in which the tenant's data is stored.
-- **Current Location Property** — `[Asset().CurrentLocationProperty()]`; `[Class().Home().CurrentLocationProperty()]` — Displays the property to which the asset is currently linked. → functions/Current-Location-Property.md
-- **Current Location Unit** — `[Asset().CurrentLocationUnit()]`; `[Class().Home().CurrentLocationUnit()]` — Displays the unit to which the asset is currently linked. → functions/Current-Location-Unit.md
+- **Current Location Property** — `[Asset().CurrentLocationProperty()]`; `[Class().Home().CurrentLocationProperty()]` — Displays the property to which the asset is currently linked. → functions-a-c.md § "Current Location Property Function (Script)"
+- **Current Location Unit** — `[Asset().CurrentLocationUnit()]`; `[Class().Home().CurrentLocationUnit()]` — Displays the unit to which the asset is currently linked. → functions-a-c.md § "Current Location Unit Function (Script)"
 - **Current Month** — `[System.CurrentMonth]` — Displays the date range of the current month (for example, 05/01/2026 - 05/31/2026 for May).
-- **Current Occupancy Count** — `[Tenant().CurrentOccupancyCount()]` — Displays the total number of contacts listed on the View Contacts pop-up. → functions/Current-Occupancy-Count.md
-- **Current Occupancy List** — `[Tenant().CurrentOccupancyList()]` — Displays the names of all contacts listed on the View Contacts pop-up. → functions/Current-Occupancy-List.md
+- **Current Occupancy Count** — `[Tenant().CurrentOccupancyCount()]` — Displays the total number of contacts listed on the View Contacts pop-up. → functions-a-c.md § "Current Occupancy Count Function (Script)"
+- **Current Occupancy List** — `[Tenant().CurrentOccupancyList()]` — Displays the names of all contacts listed on the View Contacts pop-up. → functions-a-c.md § "Current Occupancy List Function (Script)"
 - **Current Quarter** — `[System.CurrentQuarter]` — Displays the date range of the current quarter (for example, 04/01/2026 - 06/30/2026 for Q2).
 - **Current Stage** — `[Tenant().Eviction().CurrentStage]` — Displays the current step in the eviction workflow for a tenant's eviction process.
 - **Current Stage Index** — `[Violation().CurrentStageIndex]` — Displays the index number for the violation's current stage.
-- **Current Status** — `[Asset().CurrentStatus()]`; `[Class().Home().CurrentStatus()]` — Displays the status currently assigned to the asset in the Asset Status History tile. → functions/Current-Status.md
+- **Current Status** — `[Asset().CurrentStatus()]`; `[Class().Home().CurrentStatus()]` — Displays the status currently assigned to the asset in the Asset Status History tile. → functions-a-c.md § "Current Status Function (Script)"
 - **Current Tenant Count** — `[Class().FinancialProperty.CurrentTenantCount]`; `[Property().CurrentTenantCount]`; `[Unit().CurrentTenantCount]` — Displays the number of tenants currently occupying the asset's financial property.
 - **Current Year** — `[System.CurrentYear]` — Displays the date range of the current year (for example, 01/01/2026 - 12/31/2026).
-- **Date** — `[System.Date()]`; `[Violation().Stage().Date]` — Displays the current system date in the specified format. → functions/Date.md
-- **Date Add** — `[System.DateAdd()]` — Adjusts a date by adding or subtracting a specified interval of time. → functions/Date-Add.md
-- **Date Compare** — `[System.DateCompare()]` — Compares two dates. → functions/Date-Compare.md
-- **Date Difference** — `[System.DateDifference()]` — Calculates the difference between two specified dates as measured in the specified period. → functions/Date-Difference.md
+- **Date** — `[System.Date()]`; `[Violation().Stage().Date]` — Displays the current system date in the specified format. → functions-d-l.md § "Date Function (Script)"
+- **Date Add** — `[System.DateAdd()]` — Adjusts a date by adding or subtracting a specified interval of time. → functions-d-l.md § "Date Add Function (Script)"
+- **Date Compare** — `[System.DateCompare()]` — Compares two dates. → functions-d-l.md § "Date Compare Function (Script)"
+- **Date Difference** — `[System.DateDifference()]` — Calculates the difference between two specified dates as measured in the specified period. → functions-d-l.md § "Date Difference Function (Script)"
 - **Date Quoted** — `[Prospect.RentQuotes().DateQuoted]` — Displays the date the rent quote was created.
 - **Date Sent to Attorney** — `[Tenant().Eviction().DateSentToAttorney]` — Displays the date notice was sent to your attorney that a tenant's eviction process was beginning.
-- **Day** — `[System.Day()]` — Returns the day component of a date value. → functions/Day.md
-- **Day of Week** — `[System.DayOfWeek()]` — Given a value from 1 to 7, this function returns the day of the week, where 1 = Sunday. → functions/Day-of-Week.md
+- **Day** — `[System.Day()]` — Returns the day component of a date value. → functions-d-l.md § "Day Function (Script)"
+- **Day of Week** — `[System.DayOfWeek()]` — Given a value from 1 to 7, this function returns the day of the week, where 1 = Sunday. → functions-d-l.md § "Day of Week Function (Script)"
 - **Days In Year Divisor** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).DaysInYearDivisor]` — Displays the number of days in a year used to calculate the daily interest of the tenant's loan.
 - **Default Account** — `[Vendor().DefaultAccount]` — Displays the Default Account selected on the vendor's Bill Settings tile.
 - **Default Bank Name** — `[Class().FinancialProperty.DefaultBankName]`; `[Property().DefaultBankName]` — Displays the Default Bank selected on the asset's financial property Other Information tile.
@@ -181,8 +181,8 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Default Service Issue User** — `[Class().FinancialProperty.DefaultServiceIssueUser]`; `[Property().DefaultServiceIssueUser]` — Displays the user selected in the Assign Service Issues field on the asset's financial property Other Information.
 - **Departure Date** — `[Class().Reservation(ReservationCount - 1).DepartureDate]` — Displays the Departure date listed on the most recent reservation.
 - **Deposit Fees** — `[Class().Marketing.DepositFees]` — Displays the security Deposit Fee(s) required for rental as entered on the Marketing Setup pop-up in the Listing Details section.
-- **Description** — `[Job().Description]`; `[Tenant().Pet().Description]`; `[ServiceManager().Description()]`; `[Unit().UnitType.Description]`; `[Violation().Description]` — Displays the text entered in the Description field of the job's General tile. → functions/Description.md
-- **Details** — `[Class().Contact().Screening.Details()]` — Displays selected details in the associated screening for the specified contact and class. → functions/Details.md
+- **Description** — `[Job().Description]`; `[Tenant().Pet().Description]`; `[ServiceManager().Description()]`; `[Unit().UnitType.Description]`; `[Violation().Description]` — Displays the text entered in the Description field of the job's General tile. → functions-d-l.md § "Description Function (Script)"
+- **Details** — `[Class().Contact().Screening.Details()]` — Displays selected details in the associated screening for the specified contact and class. → functions-d-l.md § "Details Function (Script)"
 - **Dimensions** — `[Asset().Dimensions]`; `[Class().Home().Dimensions]` — Displays the size of the asset.
 - **Display Name** — `[Owner().DisplayName]`; `[OwnerProspect().DisplayName]`; `[Class().PrimaryOwner.DisplayName]` — Displays the Display Name entered on the owner's Generaltile.
 - **Do Not Accept Checks** — `[Tenant().DoNotAcceptChecks]` — Displays True if Don't Accept Checks is checked on the tenant's Miscellaneous tile.
@@ -196,8 +196,8 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Draw Account Name** — `[Owner().DrawAccountName]`; `[Class().PrimaryOwner.DrawAccountName]` — Displays the Draw Account entered on the Owner details page.
 - **Draw Account Number** — `[Owner().DrawAccountNumber]`; `[Class().PrimaryOwner.DrawAccountNumber]` — Displays the GL account number for the owner's draw account.
 - **Due At Booking** — `[Class().Reservation(ReservationCount - 1).DueAtBooking]` — Displays the amount due at time of booking for the tenant or prospect's reservation that occurs last.
-- **Due Date** — `[ServiceManager().DueDate()]`; `[Violation().Stage().DueDate]` — Displays the Due Date on the Issue details page. → functions/Due-Date.md
-- **Echo** — `[System.Echo()]` — Prints a literal value, results of a script function, or a variable value. → functions/Echo.md
+- **Due Date** — `[ServiceManager().DueDate()]`; `[Violation().Stage().DueDate]` — Displays the Due Date on the Issue details page. → functions-d-l.md § "Due Date Function (Script)"
+- **Echo** — `[System.Echo()]` — Prints a literal value, results of a script function, or a variable value. → functions-d-l.md § "Echo Function (Script)"
 - **Email** — `[Class().Contact().Email]`; `[Tenant().ContactByType().Email]`; `[Class().FinancialProperty.Email]`; `[OwnerProspect().Email]`; `[Property.Email]`; `[Class().Contact().IncomeVerification.Email]` — Displays the Email as entered on the contact's View Contacts pop-up.
 - **Employer** — `[Class().Contact().Employer]`; `[Tenant().ContactByType().Employer]` — Displays the Employer as entered on the contact's View Contacts pop-up.
 - **End Date** — `[Job().EndDate]`; `[Tenant()Lease().Insurance().EndDate]`; `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).EndDate]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).EndDate]` — Displays the End Date entered on the job's General tile.
@@ -205,11 +205,11 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **ePay Fee Charge Type** — `[Property().EpayFeeChargeType]` — Displays the name of the Fee Type selected on the property ePay Settings pop-up.
 - **ePay Merchant ID** — `[Property().EpayMerchantID]` — Displays the account identifier provided by Zego as entered on the System Preferences: ePay General page.
 - **ePay Warning Limit** — `[Property().EpayWarningLimit]` — Displays the amount entered in the ePay Warning Limit field on the property ePay Settings pop-up.
-- **Equal** — `[System.Equal()]` — Compares the values of two text strings and returns 1 if they match and 0 if they don't match. → functions/Equal.md
+- **Equal** — `[System.Equal()]` — Compares the values of two text strings and returns 1 if they match and 0 if they don't match. → functions-d-l.md § "Equal Function (Script)"
 - **Evicted** — `[Tenant().Eviction().Evicted]` — Displays the category of process (Evicted or Not Evicted) represented by a tenant's eviction outcome.
-- **Eviction Count** — `[Tenant().EvictionCount()]` — Displays the number of open and closed eviction processes associated with a tenant. → functions/Eviction-Count.md
+- **Eviction Count** — `[Tenant().EvictionCount()]` — Displays the number of open and closed eviction processes associated with a tenant. → functions-d-l.md § "Eviction Count Function (Script)"
 - **Eviction Filed Date** — `[Tenant().Eviction().EvictionFiledDate]` — Displays the date that a tenant's eviction case was filed with a court.
-- **Eviction List** — `[Tenant().EvictionList()]` — Displays a tab-separated list of a tenant's eviction process(es) and associated information. → functions/Eviction-List.md
+- **Eviction List** — `[Tenant().EvictionList()]` — Displays a tab-separated list of a tenant's eviction process(es) and associated information. → functions-d-l.md § "Eviction List Function (Script)"
 - **Eviction Reason** — `[Tenant().Eviction().EvictionReason]` — Displays the reason that the tenant's eviction process began.
 - **Exclude Holidays** — `[Property().ExcludeHolidays]` — Displays True if Exclude Holidays is checked on the property's Late Fees pop-up; otherwise, displays False.
 - **Exclude Weekends** — `[Property().ExcludeWeekends]` — Displays True if Exclude Weekends is checked on the property's Late Fees pop-up; otherwise, displays False.
@@ -221,16 +221,16 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Failed Calls** — `[Prospect.FailedCalls]` — Displays the number of failed calls as shown on the prospect's History/Notespop-up.
 - **Federal Tax ID** — `[Class().Contact().FederalTaxID]`; `[Tenant().ContactByType().FederalTaxID]` — Displays the Soc Sec# on the contact's View Contacts pop-up.
 - **Feed Type** — `[Class().Marketing.FeedType]` — Displays the Feed Type as entered in the Marketing Setup pop-up's Advanced Settings.
-- **Fill Budget** — `[Job().FillBudget()]`; `[Property().FillBudget()]` — Displays a collection of job-specific GL account data related to the job's budget. → functions/Fill-Budget.md
-- **Fill Chart** — `[Job().FillChart()]`; `[Property().FillChart()]`; `[Unit().FillChart()]` — Displays a collection of job-specific GL account data related to the job. → functions/Fill-Chart.md
-- **Final Date** — `[Tenant().Lease().CAMExpenseAdjustment().FinalDate()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Final-Date.md
+- **Fill Budget** — `[Job().FillBudget()]`; `[Property().FillBudget()]` — Displays a collection of job-specific GL account data related to the job's budget. → functions-d-l.md § "Fill Budget Function (Script)"
+- **Fill Chart** — `[Job().FillChart()]`; `[Property().FillChart()]`; `[Unit().FillChart()]` — Displays a collection of job-specific GL account data related to the job. → functions-d-l.md § "Fill Chart Function (Script)"
+- **Final Date** — `[Tenant().Lease().CAMExpenseAdjustment().FinalDate()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-d-l.md § "Final Date Function (Script)"
 - **Financial Property ID** — `[Asset().FinancialPropertyID]`; `[Class().Home().FinancialPropertyID]` — Displays the system-generated ID of the property to which the asset's financials are tracked.
 - **Financial Property Name** — `[Asset().FinancialPropertyName]`; `[Class().Home().FinancialPropertyName]` — Displays the name of the property to which the asset's financials are tracked.
 - **Financial Property Short Name** — `[Asset().FinancialPropertyShortName]`; `[Class().Home().FinancialPropertyShortName]` — Displays the Short Name of the property to which the asset's financials are tracked.
 - **Financial Unit ID** — `[Asset().FinancialUnitID]`; `[Class().Home().FinancialUnitID]` — Displays the system-generated ID of the unit to which the asset is linked.
 - **First Contact** — `[Prospect.FirstContact]` — Displays the date and time of the first contact with a prospect as shown on the prospect History/Notes pop-up.
-- **First Day of Month** — `[System.FirstDayOfMonth()]` — Returns the first date in a month of the specified date. → functions/First-Day-of-Month.md
-- **First Day of Year** — `[System.FirstDayOfYear()]` — Returns the first date in the year of the specified date. → functions/First-Day-of-Year.md
+- **First Day of Month** — `[System.FirstDayOfMonth()]` — Returns the first date in a month of the specified date. → functions-d-l.md § "First Day of Month Function (Script)"
+- **First Day of Year** — `[System.FirstDayOfYear()]` — Returns the first date in the year of the specified date. → functions-d-l.md § "First Day of Year Function (Script)"
 - **First Name** — `[Class().Contact().FirstName]`; `[Tenant().ContactByType().FirstName]`; `[Class().Contact().Screening.FirstName]`; `[Tenant().FirstName]`; `[Class().Contact().IncomeVerification.FirstName]` — Displays the First Name as entered on the contact's View Contacts pop-up.
 - **Fiscal Year End** — `[Class().FinancialProperty.FiscalYearEnd]`; `[Property().FiscalYearEnd]` — Displays the End date selected on the asset's financial property Fiscal Year tile.
 - **Fiscal Year Start** — `[Class().FinancialProperty.FiscalYearStart]`; `[Property().FiscalYearStart]` — Displays the Start date selected on the asset's financial property Fiscal Year tile.
@@ -239,13 +239,13 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Flat Fee** — `[Class().FinancialProperty.FlatFee]`; `[Property().FlatFee]` — Displays the Monthly Flat Fee as entered on the asset's financial property Fees Setup pop-up.
 - **Floor Count** — `[Prospect.FloorCount]` — Displays the number of Preferred Floors as entered on the prospect's Preferences tile.
 - **Floor List** — `[Prospect.FloorList]` — Displays a list of Preferred Floors, separated by commas, as entered on the prospect's Preferences tile.
-- **Format** — `[System.Format()]` — Adjusts the formatting of a date, time, or numeric value. → functions/Format.md
+- **Format** — `[System.Format()]` — Adjusts the formatting of a date, time, or numeric value. → functions-d-l.md § "Format Function (Script)"
 - **Formatted Workflow Solution Text** — `[Class().Contact().Screening.FormattedWorkflowSolutionText]` — Display the formatted workflow solution text describing the workflow solution code in the associated screening for the specified contact and class.
 - **Full Address** — `[Class().Address().FullAddress]` — Displays the full default address for the specified class.
-- **Full Name** — `[Class().Contact().FullName()]`; `[Class().ContactByType().FullName()]` — Displays information from the contact's View Contacts pop-up. → functions/Full-Name.md
-- **Full Name** — `[Class().Contact().Screening.FullName]`; `[Tenant().FullName]`; `[Class().Contact().IncomeVerification.FullName]` — Displays information from the screening correlating contact's View Contacts pop-up. → functions/Full-Name.md
+- **Full Name** — `[Class().Contact().FullName()]`; `[Class().ContactByType().FullName()]` — Displays information from the contact's View Contacts pop-up. → functions-d-l.md § "Full Name Function (Script)"
+- **Full Name** — `[Class().Contact().Screening.FullName]`; `[Tenant().FullName]`; `[Class().Contact().IncomeVerification.FullName]` — Displays information from the screening correlating contact's View Contacts pop-up. → functions-d-l.md § "Full Name Function (Script)"
 - **Full Number** — `[Class().PhoneNumber().FullNumber]` — Displays the full phone number (including the extension) for the specified class.
-- **GL Account** — `[Tenant().Lease().CAMExpenseAdjustment().GLAccount()]` — Displays the general ledger account in the GL Account column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/GL-Account.md
+- **GL Account** — `[Tenant().Lease().CAMExpenseAdjustment().GLAccount()]` — Displays the general ledger account in the GL Account column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-d-l.md § "GL Account Function (Script)"
 - **Grace Period Days** — `[Property().GracePeriodDays]` — Displays the Days field in the Grace Period section on the property's Late Fees pop-up.
 - **Grace Period Exclude Holidays** — `[Property().GracePeriodExcludeHolidays]` — Displays True if Exclude Holidays is checked in the Grace Period section on the property Late Fees pop-up.
 - **Grace Period Exclude Weekends** — `[Property().GracePeriodExcludeWeekends]` — Displays True if Exclude Weekends is checked in the Grace Period section on the property Late Fees pop-up.
@@ -254,36 +254,36 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Has Insurance** — `[Tenant().Lease().Insurance().HasInsurance]` — If the tenant has an insurance policy associated with their account, the function displays True; otherwise, displays False.
 - **Has Late Fees** — `[Property().HasLateFees]` — Displays True if Enable Special Late Charge is checked on the property Late Fees pop-up.
 - **Has Loan** — `[Tenant().HasLoan]` — Displays True if the tenant has any owner-financed loans; otherwise displays False.
-- **Has Pets** — `[ServiceManager().HasPets()]` — Displays whether a service issue linked to a property, tenant, prospect, or unit has the Pets field checked. → functions/Has-Pets.md
+- **Has Pets** — `[ServiceManager().HasPets()]` — Displays whether a service issue linked to a property, tenant, prospect, or unit has the Pets field checked. → functions-d-l.md § "Has Pets Function (Script)"
 - **Home ID** — `[Class().Home().HomeID]` — Displays the system-generated ID of the home-type asset.
-- **Home Image** — `[Class().Home().HomeImage()]` — Displays a selected image uploaded to the home-type asset's details page. → functions/Home-Image.md
-- **Homeowner Status** — `[Class().Home().HomeownerStatus()]` — Displays the current homeowner status of a home-type asset. → functions/Homeowner-Status.md
-- **Homeowner Status Count** — `[Class().Home().HomeownerStatusCount()]` — Displays the total number of homeowner statuses that were assigned to the home-type asset. → functions/Homeowner-Status-Count.md
-- **Homeowner Status List** — `[Class().Home().HomeownerStatusList()]` — Displays a list of all homeowner statuses for the home-type asset. → functions/Homeowner-Status-List.md
-- **If** — `[System.If()]` — Tests a "Condition" parameter and then executes one of two specified statements. → functions/If.md
-- **Image** — `[Class().FinancialProperty.Image(Property.LogoPath)]`; `[Class().Contact().Image(Contact.ImagePath)]`; `[Property.Image(Property.LogoPath)]`; `[System.Image()]`; `[Tenant().Pet().Image()]`; `[Violation().Image()]` — Displays the image uploaded to the asset's financial property Property Logo tile. → functions/Image.md
+- **Home Image** — `[Class().Home().HomeImage()]` — Displays a selected image uploaded to the home-type asset's details page. → functions-d-l.md § "Home Image Function (Script)"
+- **Homeowner Status** — `[Class().Home().HomeownerStatus()]` — Displays the current homeowner status of a home-type asset. → functions-d-l.md § "Homeowner Status Function (Script)"
+- **Homeowner Status Count** — `[Class().Home().HomeownerStatusCount()]` — Displays the total number of homeowner statuses that were assigned to the home-type asset. → functions-d-l.md § "Homeowner Status Count Function (Script)"
+- **Homeowner Status List** — `[Class().Home().HomeownerStatusList()]` — Displays a list of all homeowner statuses for the home-type asset. → functions-d-l.md § "Homeowner Status List (Function)"
+- **If** — `[System.If()]` — Tests a "Condition" parameter and then executes one of two specified statements. → functions-d-l.md § "If Function (Script)"
+- **Image** — `[Class().FinancialProperty.Image(Property.LogoPath)]`; `[Class().Contact().Image(Contact.ImagePath)]`; `[Property.Image(Property.LogoPath)]`; `[System.Image()]`; `[Tenant().Pet().Image()]`; `[Violation().Image()]` — Displays the image uploaded to the asset's financial property Property Logo tile. → functions-d-l.md § "Image Function (Script)"
 - **Image Path** — `[Class().Contact().ImagePath]`; `[Tenant().ContactByType().ImagePath]` — Displays the file path of the image uploaded to the contact's View Contacts pop-up.
-- **Image User Defined Field** — `[Asset().ImageUserDefinedField()]`; `[Class().Contact().ImageUserDefinedField()]`; `[CurrentUser.ImageUserDefinedField()]`; `[Eviction.ImageUserDefinedField()]`; `[Class().Home().ImageUserDefinedField()]`; `[Job().ImageUserDefinedField()]` (+more) — Displays the image in the specified image UDF for the asset. → functions/Image-User-Defined-Field.md
-- **Images** — `[Class().Marketing.Images()]` — Displays the image from the property or unit Images section. → functions/Images.md
+- **Image User Defined Field** — `[Asset().ImageUserDefinedField()]`; `[Class().Contact().ImageUserDefinedField()]`; `[CurrentUser.ImageUserDefinedField()]`; `[Eviction.ImageUserDefinedField()]`; `[Class().Home().ImageUserDefinedField()]`; `[Job().ImageUserDefinedField()]` (+more) — Displays the image in the specified image UDF for the asset. → functions-d-l.md § "Image User Defined Field Function (Script)"
+- **Images** — `[Class().Marketing.Images()]` — Displays the image from the property or unit Images section. → functions-d-l.md § "Images Function (Script)"
 - **Incl. Utilities** — `[Class().Marketing.Incl.Utilities]` — Displays the selection(s), separated by commas, checked in the Incl.
-- **Index Of** — `[System.IndexOf()]` — Finds the first occurrence of "Value2" within "Value1" and returns the one-based index. → functions/Index-Of.md
-- **Individual Hours** — `[ServiceManager().IndividualHours()]` — Displays information regarding service tech hours entered on the issue's History/Notes pop-up, including the user who performed the work and the number of hours entered, per line item. → functions/Individual-Hours.md
-- **Individual Hours Count** — `[ServiceManager().IndividualHoursCount()]` — Displays the number of service tech hours line items listed on the issue's History/Notes pop-up. → functions/Individual-Hours-Count.md
+- **Index Of** — `[System.IndexOf()]` — Finds the first occurrence of "Value2" within "Value1" and returns the one-based index. → functions-d-l.md § "Index Of Function (Script)"
+- **Individual Hours** — `[ServiceManager().IndividualHours()]` — Displays information regarding service tech hours entered on the issue's History/Notes pop-up, including the user who performed the work and the number of hours entered, per line item. → functions-d-l.md § "Individual Hours Function (Script)"
+- **Individual Hours Count** — `[ServiceManager().IndividualHoursCount()]` — Displays the number of service tech hours line items listed on the issue's History/Notes pop-up. → functions-d-l.md § "Individual Hours Count Function (Script)"
 - **Insurance Expiration Date** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).InsuranceExpirationDate]`; `[Vendor().InsuranceExpirationDate]` — Displays the Insurance Expiration date for the loan as entered on the General tile of the loan receivable's details page.
 - **Insurance Policy Count** — `[Tenant().Lease().Insurance().InsurancePolicyCount]` — Displays the tenant's total number of active policies and policies with start dates that occur in the future.
 - **Insurer** — `[Tenant().Lease().Insurance().Insurer]` — Displays the name of the insurance provider associated with the policy on the tenant's primary lease.
 - **Interest Level** — `[OwnerProspect().InterestLevel]`; `[Prospect.InterestLevel]` — Displays the ranking from 1–10 (with 10 being the highest) to measure the level of interest that the owner prospect has in owning your property as entered on the owner prospect's Lead Information tile.
 - **Interest Method** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).InterestMethod]` — Displays the method used to calculate interest for the loan as shown on the Loans Receivable page.
-- **Interest Paid** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).InterestPaid()]` — Displays the interest paid during a specified date range for the tenant's loan. → functions/Interest-Paid.md
-- **Interest Rate** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).InterestRate()]` — Displays the Current Interest Rate (%) on the loan's scoreboard in Rent Manager 12. → functions/Interest-Rate.md
+- **Interest Paid** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).InterestPaid()]` — Displays the interest paid during a specified date range for the tenant's loan. → functions-d-l.md § "Interest Paid Function (Script)"
+- **Interest Rate** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).InterestRate()]` — Displays the Current Interest Rate (%) on the loan's scoreboard in Rent Manager 12. → functions-d-l.md § "Interest Rate Function (Script)"
 - **Interested Units** — `[Prospect.InterestedUnits]` — Displays a list of property names and, if specified, the associated unit names, on the prospect's Interested Properties/Units tile.
-- **Internal Note** — `[Tenant().Lease().CAMExpenseAdjustment().InternalNote()]` — Displays the text in the Internal Note column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Internal-Note.md
+- **Internal Note** — `[Tenant().Lease().CAMExpenseAdjustment().InternalNote()]` — Displays the text in the Internal Note column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-d-l.md § "Internal Note Function (Script)"
 - **Internal Notes** — `[Violation().InternalNotes]` — Displays the violation code's Internal Notes as displayed on the violation's Violation Details tile.
 - **Is 1099** — `[Vendor().Is1099]` — Displays True if 1099 Vendor is checked on the vendor's Tax Information tile; otherwise, displays False.
 - **Is Active** — `[Class().FinancialProperty.IsActive]`; `[Job().IsActive]`; `[Property().IsActive]`; `[Vendor().IsActive]` — Displays True if Active is enabled on the asset's financial property General tile; otherwise, displays False.
 - **Is Allowed To Be Rented** — `[Asset().IsAllowedToBeRented]`; `[Class().Home().IsAllowedToBeRented]` — Displays True if the asset has Allow asset to be rented checked on the General tile.
-- **Is Board Member** — `[Class().Contact().IsBoardMember()]` — Displays whether or not the contact is an active association board member in Rent Manager 12. → functions/Is-Board-Member.md
-- **Is Closed** — `[ServiceManager().IsClosed()]`; `[Violation().IsClosed]` — Displays True if the service issue of the selected property, tenant, prospect, or unit is closed. → functions/Is-Closed.md
+- **Is Board Member** — `[Class().Contact().IsBoardMember()]` — Displays whether or not the contact is an active association board member in Rent Manager 12. → functions-d-l.md § "Is Board Member Function (Script)"
+- **Is Closed** — `[ServiceManager().IsClosed()]`; `[Violation().IsClosed]` — Displays True if the service issue of the selected property, tenant, prospect, or unit is closed. → functions-d-l.md § "Is Closed Function (Script)"
 - **Is Commercial** — `[Class().FinancialProperty.IsCommercial]`; `[Property().IsCommercial]` — Displays True if the asset's financial property has Commercial as the selected property type on the General tile.
 - **Is Committee Member** — `[Class().Contact().IsCommitteeMember]` — Displays whether or not the contact is an association committee member in Rent Manager 12.
 - **Is Company** — `[Tenant().IsCompany]` — Displays 1 if Company is checked on the tenant's General tile; otherwise, 0 displays.
@@ -302,18 +302,18 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Is Private** — `[Vendor().IsPrivate]` — Displays 1 if Private is checked on the vendor's General tile; otherwise, displays 0.
 - **Is Property Level Online Listings** — `[Class().FinancialProperty.IsPropertyLevelOnlineListings]`; `[Property().IsPropertyLevelOnlineListings]` — Displays True if the Property Level Online Listings option on the asset's financial property Other Information tile is checked; otherwise, False displays.
 - **Is Prospect** — `[Tenant().IsProspect]` — Displays False if used in a tenant letter template.
-- **Is Read** — `[ServiceManager().IsRead()]` — Displays whether the service issue has been viewed. → functions/Is-Read.md
+- **Is Read** — `[ServiceManager().IsRead()]` — Displays whether the service issue has been viewed. → functions-d-l.md § "Is Read Function (Script)"
 - **Is Text Ready** — `[Class().Contact().PhoneNumber().IsTextReady]` — Displays 1 if the contact's the phone number has T (SMS/Text Ready) checked on the View Contacts pop-up.
 - **Is Weekly** — `[Tenant().IsWeekly]` — Displays 1 if the Rent Period is Weekly on the tenant's General tile.
-- **Issue History** — `[ServiceManager().IssueHistory()]` — Displays entries from the service issue's Issue History pop-up, which lists other issues associated with any linked entities. → functions/Issue-History.md
+- **Issue History** — `[ServiceManager().IssueHistory()]` — Displays entries from the service issue's Issue History pop-up, which lists other issues associated with any linked entities. → functions-d-l.md § "Issue History Function (Script)"
 - **Job Type** — `[Job().JobType]` — Displays the name of the Job Type as selected on the job's General tile.
 - **Judgment Amount** — `[Tenant().Eviction().JudgmentAmount]` — Displays the balance the tenant owes after a judgment is rendered in court.
-- **Last Charge Date** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).LastChargeDate()]` — Displays the date of the last posted recurring loan charges on the tenant's View Transactions pop-up. → functions/Last-Charge-Date.md
+- **Last Charge Date** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).LastChargeDate()]` — Displays the date of the last posted recurring loan charges on the tenant's View Transactions pop-up. → functions-d-l.md § "Last Charge Date Function (Script)"
 - **Last Contact** — `[Prospect.LastContact]` — Displays the date and time of the last contact with a prospect as shown on the prospect's Last Contact summary card.
-- **Last Day Of The Month** — `[System.LastDayOfMonth()]` — Returns the last date in the month of the specified date. → functions/Last-Day-of-The-Month.md
-- **Last Day Of The Year** — `[System.LastDayOfYear()]` — Returns the last date in the year of the specified date. → functions/Last-Day-of-The-Year.md
-- **Last Hard Close Date** — `[Property().LastHardCloseDate()]` — Displays the accounting close date for the previous period. → functions/Last-Hard-Close-Date.md
-- **Last Hard Close Effective Date** — `[Property().LastHardCloseEffectiveDate()]` — Displays the accounting close effective date for the previous period. → functions/Last-Hard-Close-Effective-Date.md
+- **Last Day Of The Month** — `[System.LastDayOfMonth()]` — Returns the last date in the month of the specified date. → functions-d-l.md § "Last Day of Month Function (Script)"
+- **Last Day Of The Year** — `[System.LastDayOfYear()]` — Returns the last date in the year of the specified date. → functions-d-l.md § "Last Day of Year Function (Script)"
+- **Last Hard Close Date** — `[Property().LastHardCloseDate()]` — Displays the accounting close date for the previous period. → functions-d-l.md § "Last Hard Close Date Function (Script)"
+- **Last Hard Close Effective Date** — `[Property().LastHardCloseEffectiveDate()]` — Displays the accounting close effective date for the previous period. → functions-d-l.md § "Last Hard Close Effective Date Function (Script)"
 - **Last History Item** — `[Prospect.LastHistoryItem]` — Displays the date and time of the last history item, which is the latest entry, as shown on the prospect's History/Notes pop-up.
 - **Last Maintenance Date** — `[Asset().LastMaintenanceDate]`; `[Class().Home().LastMaintenanceDate]` — Displays the date on which maintenance was last performed on the asset according to the asset's History/Notes pop-up.
 - **Last Management Fee Post** — `[Class().FinancialProperty.LastManagementFeePost]`; `[Property().LastManagementFeePost]` — Displays the date of the most recent management fee posting, as shown on the asset's financial property Property Fee pop-up.
@@ -327,7 +327,7 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Last Quarter** — `[System.LastQuarter]` — Displays the date range of the previous quarter (for example, 01/01/2026 - 03/31/2026 if today's date is in Q2).
 - **Last Stage Change Date** — `[Tenant().Eviction().LastStageChangeDate]` — Displays the date that the eviction stage for a tenant's eviction process was updated by a user.
 - **Last Year** — `[System.LastYear]` — Displays the date range of the previous year (for example, 01/01/2026 - 03/31/2026).
-- **Late Fee Amount** — `[Tenant().LateFeeAmount()]` — Displays the total late fees associated with the tenant's account as of the specified date. → functions/Late-Fee-Amount.md
+- **Late Fee Amount** — `[Tenant().LateFeeAmount()]` — Displays the total late fees associated with the tenant's account as of the specified date. → functions-d-l.md § "Late Fee Amount Function (Script)"
 - **Latitude Coordinate** — `[Class().Marketing.LatitudeCoordinate]` — Displays the Latitude as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Laundry** — `[Class().Marketing.Laundry]` — Displays the selection(s), separated by commas, checked in the Laundry drop-down list on the Marketing Setup pop-up in the Features section.
 - **Lead Source** — `[OwnerProspect().LeadSource]`; `[Prospect.LeadSource]`; `[Class().Reservation(ReservationCount - 1).LeadSource]` — Displays the name of the marketing lead source as entered on the owner prospect's Lead Information tile.
@@ -346,32 +346,32 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Lease Start Date** — `[Tenant().Lease().LeaseStartDate]`; `[Prospect.LeaseStartDate]` — Displays the Lease Start date on the selected lease for the tenant.
 - **Lease Term** — `[Tenant().Lease().LeaseTerm]`; `[Prospect.LeaseTerm]`; `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).LeaseTerm]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).LeaseTerm]`; `[Prospect.RentQuotes().LeaseTerm]` — Displays the Lease Term entry for the selected lease on the tenant's View Leases pop-up.
 - **Lease Terms** — `[Class().Marketing.LeaseTerms]` — Displays the selection(s), separated by commas, checked in the Lease Terms drop-down list on the Marketing Setup pop-up in the Listing Details section.
-- **Left** — `[System.Left()]` — Returns a specified number of characters from the left side of a string. → functions/Left.md
-- **Left Trim** — `[System.LeftTrim()]` — Returns a text sting with the white space removed from the left of the first non-whitespace character. → functions/Left-Trim.md
-- **Length** — `[System.Length()]` — Returns the number of characters in a text string. → functions/Length.md
+- **Left** — `[System.Left()]` — Returns a specified number of characters from the left side of a string. → functions-d-l.md § "Left Function (Script)"
+- **Left Trim** — `[System.LeftTrim()]` — Returns a text sting with the white space removed from the left of the first non-whitespace character. → functions-d-l.md § "Left Trim Function (Script)"
+- **Length** — `[System.Length()]` — Returns the number of characters in a text string. → functions-d-l.md § "Length Function (Script)"
 - **Letter Template** — `[Violation().Stage().LetterTemplate]` — Displays the name of the letter template associated with the violation.
 - **License** — `[Class().Contact().License]`; `[Tenant().ContactByType().License]` — Displays the License number as entered on the contact's View Contacts pop-up.
 - **Lienholder** — `[Asset().Lienholder]` — Displays the name of the financial institution that retains legal claim to the asset until the associated loan is paid off, as set on the asset's Purchase & Loan Information tile.
-- **Line Feed** — `[System.LineFeed]` — Inserts a new line in the results at the location of the statement. → functions/Line-Feed.md
+- **Line Feed** — `[System.LineFeed]` — Inserts a new line in the results at the location of the statement. → functions-d-l.md § "Line Feed Function (Script)"
 - **Link** — `[Job().Link]` — Displays the name of the Property, Unit, or Asset selected in the job's Link tile.
 - **Link Type** — `[Job().LinkType]` — Displays the link type (Property, Unit, or Asset) selected in the job's Link tile.
-- **Links** — `[ServiceManager().Links()]` — Displays any tenant, prospect, unit, and/or property to which the issue is linked. → functions/Links.md
-- **List** — `[Class().ServiceManager().List()]` — Displays a list of service issues linked to the property, tenant, prospect, or unit within a specified date range. → functions/List.md
+- **Links** — `[ServiceManager().Links()]` — Displays any tenant, prospect, unit, and/or property to which the issue is linked. → functions-d-l.md § "Links Function (Script)"
+- **List** — `[Class().ServiceManager().List()]` — Displays a list of service issues linked to the property, tenant, prospect, or unit within a specified date range. → functions-d-l.md § "List Function (Script)"
 - **Listing URL** — `[Class().Marketing.ListingURL]` — Displays the Listing URL as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Loan Count** — `[Tenant().LoanCount]` — Displays the number of owner-financed loans associated with the tenant's account.
 - **Loan ID** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).LoanID]` — Displays the internally generated loan ID for the tenant's loan.
 - **Loan List** — `[Tenant().LoanList]` — Displays the Reference number of all owner-financed loans associated with the tenant's account.
 - **Loan Number** — `[Asset().LoanNumber]` — Displays the issuer-assigned number that identifies the asset's associated loan, as set on the asset's Purchase & Loan Information tile.
-- **Location History** — `[Asset().LocationHistory()]`; `[Class().Home().LocationHistory()]` — Displays the current and past properties and units to which the asset is linked in the Asset Location tile. → functions/Location-History.md
-- **Location History Count** — `[Asset().LocationHistoryCount()]`; `[Class().Home().LocationHistoryCount()]` — Displays the number of properties to which the asset is linked in the Asset Location tile. → functions/Location-History-Count.md
+- **Location History** — `[Asset().LocationHistory()]`; `[Class().Home().LocationHistory()]` — Displays the current and past properties and units to which the asset is linked in the Asset Location tile. → functions-d-l.md § "Location History Function (Script)"
+- **Location History Count** — `[Asset().LocationHistoryCount()]`; `[Class().Home().LocationHistoryCount()]` — Displays the number of properties to which the asset is linked in the Asset Location tile. → functions-d-l.md § "Location History Count Function (Script)"
 - **Lockbox ID** — `[Tenant().LockboxID]` — Displays the Company Code, the number of the tenant's associated Lockbox barcode, and the tenant's account number appended as a string.
 - **Lockout Date** — `[Tenant().Eviction().LockoutDate]` — Displays the date after which the tenant is locked out of the unit by law enforcement.
 - **Logo Image URL** — `[Class().FinancialProperty.LogoImageURL]`; `[Property().LogoImageURL]` — Displays the URL address of the image uploaded to the asset's financial property Property Logo tile.
 - **Logo Path** — `[Class().FinancialProperty.LogoPath]`; `[Property().LogoPath]` — Displays the file path of the image uploaded to the asset's financial property Property Logo tile.
 - **Long Term Rental** — `[Class().Reservation(ReservationCount - 1).LongTermRental]` — Displays Yes if Long Term Rental is checked on the most recent reservation and No if not.
 - **Longitude Coordinate** — `[Class().Marketing.LongitudeCoordinate]` — Displays the Longitude as entered in the Marketing Setup pop-up's Advanced Settings.
-- **Lost Reason** — `[Prospect.LostReason()]` — Displays the reason the selected prospect was lost as entered in the prospect's Status summary card. → functions/Lost-Reason.md
-- **Lower Case** — `[System.LowerCase()]` — Returns a text string converted to lower case. → functions/Lower-Case.md
+- **Lost Reason** — `[Prospect.LostReason()]` — Displays the reason the selected prospect was lost as entered in the prospect's Status summary card. → functions-d-l.md § "Lost Reason Function (Script)"
+- **Lower Case** — `[System.LowerCase()]` — Returns a text string converted to lower case. → functions-d-l.md § "Lower Case Function (Script)"
 - **Maintenance Period** — `[Asset().MaintenancePeriod]`; `[Class().Home().MaintenancePeriod]` — Displays the Service Period for the asset's maintenance as entered in the asset's Warranty/Maintenance tile.
 - **Manager Name** — `[Class().FinancialProperty.ManagerName]`; `[Property().ManagerName]` — Displays the name of the Manager as entered on the asset's financial property General tile.
 - **Manufacture Date** — `[Asset().ManufactureDate]`; `[Class().Home().ManufactureDate]` — Displays the Manufacture date as entered on the asset's Details tile.
@@ -388,58 +388,58 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Marketing Description** — `[Class().Marketing.MarketingDescription]` — Displays the text or value as entered on the Marketing Setup pop-up in the Marketing Description section.
 - **Marketing Name** — `[Class().Marketing.MarketingName()]` — Displays the Marketing Name as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Maturity Date** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).MaturityDate]` — Displays the Maturity Date as listed on the loan receivable's details page on the scoreboard.
-- **Maximum** — `[System.Maximum()]` — Compares two numeric values and returns the larger value. → functions/Maximum.md
+- **Maximum** — `[System.Maximum()]` — Compares two numeric values and returns the larger value. → functions-m-r.md § "Maximum Function (Script)"
 - **Maximum Fee** — `[Class().FinancialProperty.MaximumFee]`; `[Property().MaximumFee]` — Displays the Per Post Max Fee for advanced fee setups, the Monthly Max Fee for standard fee setups, or the Per Unit Max Fee for fee setups with the Post Per Unit option enabled, as listed on the asset's financial propert
-- **Mid** — `[System.Mid()]` — Returns a portion of a given value starting at the specified character and running for the specified number of characters. → functions/Mid.md
+- **Mid** — `[System.Mid()]` — Returns a portion of a given value starting at the specified character and running for the specified number of characters. → functions-m-r.md § "Mid Function (Script)"
 - **Middle Name** — `[Class().Contact().MiddleName]`; `[Tenant().ContactByType().MiddleName]`; `[Class().Contact().Screening.MiddleName]` — Displays the Middle Name as entered on the contact's View Contacts pop-up.
-- **Minimum** — `[System.Minimum()]` — Compares two numeric values and returns the smaller value. → functions/Minimum.md
+- **Minimum** — `[System.Minimum()]` — Compares two numeric values and returns the smaller value. → functions-m-r.md § "Minimum Function (Script)"
 - **Minimum Balance** — `[Property().MinimumBalance]` — Displays the Minimum Balance as entered in the Per Day section of the property Late Fees pop-up.
 - **Minimum Fee** — `[Class().FinancialProperty.MinimumFee]`; `[Property().MinimumFee]` — Displays the Per Post Min Fee for advanced fee setups, the Monthly Min Fee for standard fee setups, or the Per Unit Max Fee for fee setups with the Post Per Unit option enabled, as listed on the asset's financial propert
 - **Model Number** — `[Asset().ModelNumber]`; `[Class().Home().ModelNumber]` — Displays the Model number as entered on the asset's Details tile.
-- **Month** — `[System.Month()]` — Returns the month component of a date value. → functions/Month.md
+- **Month** — `[System.Month()]` — Returns the month component of a date value. → functions-m-r.md § "Month Function (Script)"
 - **Monthly Rent** — `[Class().Contact().Screening.MonthlyRent]` — Displays the monthly rent in the associated screening for the specified contact and class.
 - **Move In Date** — `[Tenant().Lease().MoveInDate]`; `[Prospect.MoveInDate]`; `[Prospect.RentQuotes().MoveInDate]` — Displays the Move In date of the selected lease on the tenant's View Leases pop-up.
 - **Move Out Date** — `[Tenant().Lease().MoveOutDate]`; `[Prospect.MoveOutDate]` — Displays the Move Out date of the selected lease on the tenant's View Leases pop-up.
 - **Named Insured** — `[Tenant().Lease().Insurance().NamedInsured]` — Displays the full name of the Named Insured associated with the policy on the tenant's primary lease.
-- **Next Hard Close Date** — `[Property().NextHardCloseDate()]` — Displays the accounting close date for the property's current period. → functions/Next-Hard-Close-Date.md
-- **Next Hard Close Effective Date** — `[Property().NextHardCloseEffectiveDate()]` — Displays the accounting close effective date for the property's current period. → functions/Next-Hard-Close-Effective-Date.md
+- **Next Hard Close Date** — `[Property().NextHardCloseDate()]` — Displays the accounting close date for the property's current period. → functions-m-r.md § "Next Hard Close Date Function (Script)"
+- **Next Hard Close Effective Date** — `[Property().NextHardCloseEffectiveDate()]` — Displays the accounting close effective date for the property's current period. → functions-m-r.md § "Next Hard Close Effective Date Function (Script)"
 - **Next Maintenance Date** — `[Asset().NextMaintenanceDate]`; `[Class().Home().NextMaintenanceDate]` — Displays the date of the Next Maintenance due for the asset, as shown on the asset's Warranty/Maintenance tile.
 - **Next Month** — `[System.NextMonth]` — Displays the date range of the upcoming month (for example, 01/01/2026 - 01/31/2026).
 - **Next Quarter** — `[System.NextQuarter]` — Displays the date range of the upcoming quarter (for example, 07/01/2026 - 09/30/2026 if today's date is in Q2).
-- **Next Recurring Charge Change Date** — `[Tenant().Lease().NextRecurringChargeChangeDate()]`; `[Tenant().NextRecurringChargeChangeDate()]` — Displays the date of the next scheduled change to the recurring charge on the tenant's View Recurring Charges pop-up for the selected lease. → functions/Next-Recurring-Charge-Change-Date.md
+- **Next Recurring Charge Change Date** — `[Tenant().Lease().NextRecurringChargeChangeDate()]`; `[Tenant().NextRecurringChargeChangeDate()]` — Displays the date of the next scheduled change to the recurring charge on the tenant's View Recurring Charges pop-up for the selected lease. → functions-m-r.md § "Next Recurring Charge Change Date Function (Script)"
 - **Next Year** — `[System.NextYear]` — Displays the date range of the upcoming year (for example, 01/01/2026 - 12/31/2026).
 - **Nights** — `[Class().Reservation(ReservationCount - 1).Nights]` — Displays the # of Nights based on the difference between on the Arrival date and Departure listed on the most recent reservation.
 - **Notice Date** — `[Tenant().Lease().NoticeDate]`; `[Tenant().Eviction().NoticeDate]` — Displays the move out Notice date of the selected lease on the tenant's View Leases pop-up.
-- **Number** — `[Class().PhoneNumber().Number]`; `[ServiceManager().Number()]` — Displays the phone number (excluding extension) for the specified class. → functions/Number.md
-- **Number As Text** — `[System.NumberAsText()]` — Converts the specified numeric value into written text including decimals represented as xx/100. → functions/Number-as-Text.md
-- **Number Suffix** — `[System.NumberSuffix()]` — Returns the correct text suffix for a numeric value. → functions/Number-Suffix.md
-- **Occupancy Count** — `[Class().FinancialProperty.OccupancyCount()]`; `[Property().OccupancyCount()]` — Displays the total number of contacts on the tenant's View Contacts pop-up for each tenant at the asset's financial property. → functions/Occupancy-Count.md
-- **Occupied Unit Count** — `[Class().FinancialProperty.OccupiedUnitCount()]`; `[Property().OccupiedUnitCount()]` — Displays the total number of occupied units at the asset's financial property. → functions/Occupied-Unit-Count.md
-- **Occupied Unit List** — `[Class().FinancialProperty.OccupiedUnitList()]`; `[Property().OccupiedUnitList()]` — Displays a list of all occupied units (separated by commas) at the asset's financial property. → functions/Occupied-Unit-List.md
+- **Number** — `[Class().PhoneNumber().Number]`; `[ServiceManager().Number()]` — Displays the phone number (excluding extension) for the specified class. → functions-m-r.md § "Number Function (Script)"
+- **Number As Text** — `[System.NumberAsText()]` — Converts the specified numeric value into written text including decimals represented as xx/100. → functions-m-r.md § "Number as Text Function (Script)"
+- **Number Suffix** — `[System.NumberSuffix()]` — Returns the correct text suffix for a numeric value. → functions-m-r.md § "Number Suffix Function (Script)"
+- **Occupancy Count** — `[Class().FinancialProperty.OccupancyCount()]`; `[Property().OccupancyCount()]` — Displays the total number of contacts on the tenant's View Contacts pop-up for each tenant at the asset's financial property. → functions-m-r.md § "Occupancy Count Function (Script)"
+- **Occupied Unit Count** — `[Class().FinancialProperty.OccupiedUnitCount()]`; `[Property().OccupiedUnitCount()]` — Displays the total number of occupied units at the asset's financial property. → functions-m-r.md § "Occupied Unit Count Function (Script)"
+- **Occupied Unit List** — `[Class().FinancialProperty.OccupiedUnitList()]`; `[Property().OccupiedUnitList()]` — Displays a list of all occupied units (separated by commas) at the asset's financial property. → functions-m-r.md § "Occupied Unit List Function (Script)"
 - **Oldest Active Charge Age** — `[Tenant().Lease().OldestActiveChargeAge]`; `[Tenant().OldestActiveChargeAge]` — Displays the age, in days, of the oldest unpaid charge for the selected lease on the tenant's account.
 - **One Month Only** — `[Class().FinancialProperty.OneMonthOnly]`; `[Property().OneMonthOnly]` — Displays True if One Month Only is checked in the Per Day Options section on the property Late Fees pop-up.
-- **One-Time Charge Amount** — `[Prospect.RentQuotes().OneTimeChargeAmount()]` — Displays the total amount of all one-time charges in the rent quote. → functions/One-Time-Charge-Amount.md
+- **One-Time Charge Amount** — `[Prospect.RentQuotes().OneTimeChargeAmount()]` — Displays the total amount of all one-time charges in the rent quote. → functions-m-r.md § "One-Time Charge Amount Function (Script)"
 - **One-Time Charge Count** — `[Prospect.RentQuotes().OneTimeChargeCount]` — Displays the number of one-time charges in the rent quote.
-- **One-Time Charges List** — `[Prospect.RentQuotes().OneTimeChargesList()]` — Displays a list with the charge type and amount of all one-time charges in the rent quote. → functions/One-Time-Charges-List.md
-- **Open Charges** — `[Class().FinancialProperty.OpenCharges()]`; `[Property().OpenCharges()]` — Displays the total value of all open charges at the asset's financial property. → functions/Open-Charges.md
-- **Open Charges Amount** — `[Owner().OpenChargesAmount()]`; `[Class().PrimaryOwner.OpenChargesAmount()]`; `[Tenant().Lease().OpenChargesAmount()]`; `[Tenant().OpenChargesAmount()]` — Displays the total amount of open charges as listed on the owner's Management Company pop-up. → functions/Open-Charges-Amount.md
-- **Open Charges List** — `[Owner().OpenChargesList()]`; `[Class().PrimaryOwner.OpenChargesList()]`; `[Tenant().Lease().OpenChargesList()]`; `[Tenant().OpenChargesList()]`; `[Prospect().OpenChargesList()]` — Displays a list of each of open charge on the owner's Management Company pop-up. → functions/Open-Charges-List.md
-- **Open Credits** — `[Class().FinancialProperty.OpenCredits()]`; `[Property().OpenCredits()]` — Displays the total value of all open credits at the asset's financial property. → functions/Open-Credits.md
+- **One-Time Charges List** — `[Prospect.RentQuotes().OneTimeChargesList()]` — Displays a list with the charge type and amount of all one-time charges in the rent quote. → functions-m-r.md § "One Time Charges List Function (Script)"
+- **Open Charges** — `[Class().FinancialProperty.OpenCharges()]`; `[Property().OpenCharges()]` — Displays the total value of all open charges at the asset's financial property. → functions-m-r.md § "Open Charges Function (Script)"
+- **Open Charges Amount** — `[Owner().OpenChargesAmount()]`; `[Class().PrimaryOwner.OpenChargesAmount()]`; `[Tenant().Lease().OpenChargesAmount()]`; `[Tenant().OpenChargesAmount()]` — Displays the total amount of open charges as listed on the owner's Management Company pop-up. → functions-m-r.md § "Open Charges Amount Function (Script)"
+- **Open Charges List** — `[Owner().OpenChargesList()]`; `[Class().PrimaryOwner.OpenChargesList()]`; `[Tenant().Lease().OpenChargesList()]`; `[Tenant().OpenChargesList()]`; `[Prospect().OpenChargesList()]` — Displays a list of each of open charge on the owner's Management Company pop-up. → functions-m-r.md § "Open Charges List Function (Script)"
+- **Open Credits** — `[Class().FinancialProperty.OpenCredits()]`; `[Property().OpenCredits()]` — Displays the total value of all open credits at the asset's financial property. → functions-m-r.md § "Open Credits Function (Script)"
 - **Opening Square Bracket** — `[System.OpeningSquareBracket]` — Inserts a new opening square bracket [ in the results at the location of the statement.
-- **ORI Property** — `[Prospect.RentQuotes().ORIProperty()]` — Displays the name of the property associated with the other rentable item (ORI) unit on the rent quote. → functions/ORI-Property.md
-- **ORI Unit** — `[Prospect.RentQuotes().ORIUnit()]` — Displays the unit name of the other rentable item (ORI) associated with the rent quote. → functions/ORI-Unit.md
+- **ORI Property** — `[Prospect.RentQuotes().ORIProperty()]` — Displays the name of the property associated with the other rentable item (ORI) unit on the rent quote. → functions-m-r.md § "ORI Property Function (Script)"
+- **ORI Unit** — `[Prospect.RentQuotes().ORIUnit()]` — Displays the unit name of the other rentable item (ORI) associated with the rent quote. → functions-m-r.md § "ORI Unit Function (Script)"
 - **Origination Date** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OriginationDate]` — Displays theOrigination Date as listed on the Loans Receivable page.
 - **Other Charges Charge Amount** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesChargeAmount]` — Displays theAmount of a charge listed on the Other Charges pop-up.
 - **Other Charges Charge Type** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesChargeType]` — Displays theCharge Type name for a charge listed on the Other Charges pop-up.
 - **Other Charges Charge Type Description** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesChargeTypeDescription]` — Displays the description of the charge type for a charge listed on the Other Charges pop-up.
 - **Other Charges Comment** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesComment]` — Displays theComment for a charge listed on the Other Charges pop-up.
 - **Other Charges Count** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesCount]` — Displays the number of charges listed on the Other Charges pop-up.
-- **Other Charges List** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesList()]` — Displays the list of charges on the Other Charges pop-up. → functions/Other-Charges-List.md
+- **Other Charges List** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).OtherChargesList()]` — Displays the list of charges on the Other Charges pop-up. → functions-m-r.md § "Other Charges List Function (Script)"
 - **Outcome** — `[Tenant().Eviction().Outcome]` — Displays the court decision and resulting action against the tenant.
 - **Owner Contract ID** — `[Class().Ownership().OwnerContractID]` — Displays the system-generated contract ID number of the ownership.
 - **Owner Count** — `[Property().OwnerCount]` — Displays the number of owners listed on the property's Owners pop-up.
 - **Owner ID** — `[Owner().OwnerID]`; `[Class().PrimaryOwner.OwnerID]` — Displays the system-generated ID for the owner.
-- **Owner Last Payment Amount** — `[Owner().OwnerLastPaymentAmount()]`; `[Class().PrimaryOwner.OwnerLastPaymentAmount()]` — Displays the dollar amount the owner was last paid as shown on the owner's Checks pop-up. → functions/Owner-Last-Payment-Amount.md
+- **Owner Last Payment Amount** — `[Owner().OwnerLastPaymentAmount()]`; `[Class().PrimaryOwner.OwnerLastPaymentAmount()]` — Displays the dollar amount the owner was last paid as shown on the owner's Checks pop-up. → functions-m-r.md § "Owner Last Payment Amount Function (Script)"
 - **Owner List** — `[Property().OwnerList]` — Displays a list of the names for all owners listed on the property's Owners pop-up.
 - **Owner Name** — `[Asset().OwnerName]`; `[Class().Home().OwnerName]` — Displays the name of the first owner listed on the asset's financial property Owners pop-up.
 - **Owner Prospect ID** — `[OwnerProspect().OwnerProspectID]` — Displays the system-generated ID number for the owner prospect.
@@ -449,12 +449,12 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Page Break** — `[System.PageBreak]` — Inserts a page break in the results.
 - **Partner Count** — `[Owner().PartnerCount]`; `[Class().PrimaryOwner.PartnerCount]` — Displays the number of unique partners the owner has across all their ownerships, as listed on each property's Owners pop-up.
 - **Partner List** — `[Owner().PartnerList]`; `[Class().PrimaryOwner.PartnerList]` — Displays a list of names (separated by commas) for each unique partners the owner has across all their ownerships, as listed on each property's Owners pop-up.
-- **Pay Off Amount** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PayOffAmount()]` — Displays the total payoff amount based on payments received as of a specified date for the loan. → functions/Pay-Off-Amount.md
-- **Payment Amount** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PaymentAmount()]` — Displays the total payment amount for the specified payment number of the loan. → functions/Payment-Amount.md
+- **Pay Off Amount** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PayOffAmount()]` — Displays the total payoff amount based on payments received as of a specified date for the loan. → functions-m-r.md § "Pay Off Amount Function (Script)"
+- **Payment Amount** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PaymentAmount()]` — Displays the total payment amount for the specified payment number of the loan. → functions-m-r.md § "Payment Amount Function (Script)"
 - **Payment Day** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PaymentDay]` — Displays thePayment Day as listed on the loan receivable's details page on the General tile.
 - **Payment Method** — `[Owner().PaymentMethod]`; `[Owner().Partner().PaymentMethod]`; `[Class().PrimaryOwner.PaymentMethod]`; `[Vendor().PaymentMethod]` — Displays the Payment Method entered on the owner's Miscellaneous tile.
-- **Payments** — `[Owner().Payments()]`; `[Class().PrimaryOwner.Payments()]`; `[Tenant().Lease().Payments()]`; `[Tenant().Payments()]`; `[Class().Reservation(ReservationCount - 1).Payments]` — Displays a list of payments for the selected owner. → functions/Payments.md
-- **Payments Received** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PaymentsReceived()]` — Displays the total loan payments received as of a specified date range for the loan. → functions/Payments-Received.md
+- **Payments** — `[Owner().Payments()]`; `[Class().PrimaryOwner.Payments()]`; `[Tenant().Lease().Payments()]`; `[Tenant().Payments()]`; `[Class().Reservation(ReservationCount - 1).Payments]` — Displays a list of payments for the selected owner. → functions-m-r.md § "Payments Function (Script)"
+- **Payments Received** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PaymentsReceived()]` — Displays the total loan payments received as of a specified date range for the loan. → functions-m-r.md § "Payments Received Function (Script)"
 - **Per Date Late Fee Amount** — `[Tenant().PerDateLateFeeAmount]` — Displays the Amount as entered in the Per Day Options section on the tenant Late Fees pop-up.
 - **Per Day Amount** — `[Property().PerDayAmount]` — Displays the Amount as entered in the Per Day Options section on the property Late Fees pop-up.
 - **Per Day Limit Amount** — `[Property().PerDayLimitAmount]` — Displays the Late Fee Limit as entered in the Per Day Options section on the property Late Fees pop-up.
@@ -464,7 +464,7 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Percent Rent Only** — `[Property().PercentRentOnly]` — Displays True if On Rent Only is checked for the Percent field in the Posted Late Fees section on the property Late Fees pop-up.
 - **Percent Total Income** — `[Class().FinancialProperty.PercentTotalIncome]`; `[Property().PercentTotalIncome]` — Displays the value entered in the % of Total Income field on the asset's financial property Fees Setup pop-up.
 - **Percentage Owned** — `[Class().Ownership().PercentageOwned]` — Displays the percentage of ownership as entered on the owner's Ownership pop-up.
-- **Periods** — `[Tenant().Lease().CAMExpenseAdjustment().Periods()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Periods.md
+- **Periods** — `[Tenant().Lease().CAMExpenseAdjustment().Periods()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-m-r.md § "Periods Function (Script)"
 - **Pet Count** — `[Tenant().PetCount]` — Displays the total number of pets on the tenant account in the Pets tile.
 - **Pet Type** — `[Tenant().Pet().PetType]` — Displays the Pet Type entered on the tenant or prospect's details page on the Pets tile.
 - **Pets** — `[Class().Reservation(ReservationCount - 1).Pets]`; `[Class().Marketing.Pets]` — Displays the # of Pets listed on the most recent reservation    Displays the selection(s), separated by commas, checked in the Pets drop-down list on the Marketing Setup pop-up in the Features section.
@@ -472,33 +472,33 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Phone Number Count** — `[Class().Contact().PhoneNumberCount]`; `[OwnerProspect().PhoneNumberCount]`; `[Property().PhoneNumberCount]` — Displays the total count of phone numbers as entered on contact's View Contacts pop-up.
 - **Portal User Name** — `[Owner().PortalUserName]`; `[Owner().Partner().PortalUserName]`; `[Class().PrimaryOwner.PortalUserName]`; `[Tenant().PortalUserName]` — Displays the Username for the owner's Owner Web Access account.
 - **Postal Code** — `[Class().Address().PostalCode]`; `[Class().Contact().Screening.PostalCode]`; `[Class().Contact().IncomeVerification.PostalCode]` — Displays the postal code of the default address for the specified class.
-- **Posted Charges** — `[System.PostedCharges()]` — Calculates the total of all recurring charges posted as of today. → functions/Posted-Charges.md
-- **Previous Recurring Charge Change Date** — `[Tenant().Lease().PreviousRecurringChargeChangeDate()]`; `[Tenant().PreviousRecurringChargeChangeDate()]` — Displays the date of the previous scheduled change to the recurring charge on the tenant's  View Recurring Charges pop-up for the selected lease. → functions/Previous-Recurring-Charge-Change-Date.md
+- **Posted Charges** — `[System.PostedCharges()]` — Calculates the total of all recurring charges posted as of today. → functions-m-r.md § "Posted Charges Function (Script)"
+- **Previous Recurring Charge Change Date** — `[Tenant().Lease().PreviousRecurringChargeChangeDate()]`; `[Tenant().PreviousRecurringChargeChangeDate()]` — Displays the date of the previous scheduled change to the recurring charge on the tenant's  View Recurring Charges pop-up for the selected lease. → functions-m-r.md § "Previous Recurring Charge Change Date Function (Script)"
 - **Price** — `[Class().Marketing.Price]` — Displays Price as entered on the Marketing Setup pop-up in the Listing Details section.
 - **Principal** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).Principal]` — Displays the Original Principal of the loan receivable.
-- **Principal Paid** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PrincipalPaid()]` — Displays the total of principal paid as of a specified date range for the loan based on actual payments received. → functions/Principal-Paid.md
-- **Priority** — `[ServiceManager().Priority()]` — Displays the Priority selected on the service issue's Details tile. → functions/Priority.md
+- **Principal Paid** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).PrincipalPaid()]` — Displays the total of principal paid as of a specified date range for the loan based on actual payments received. → functions-m-r.md § "Principal Paid Function (Script)"
+- **Priority** — `[ServiceManager().Priority()]` — Displays the Priority selected on the service issue's Details tile. → functions-m-r.md § "Priority Function (Script)"
 - **Prohibited Equipment** — `[Unit().ProhibitedRVs]` — Displays a list of prohibited RV types and other prohibited equipment as defined on the unit's RV/Campground Information tile.
-- **Project** — `[ServiceManager().Project()]` — Displays the Project selected on the service issue's Details tile. → functions/Project.md
-- **Property All Recurring Charges** — `[Class().FinancialProperty.PropertyAllRecurringCharges()]`; `[Property().PropertyAllRecurringCharges()]` — Displays the total value of all recurring charges in effect for the current tenants of the asset's financial property. → functions/Property-All-Recurring-Charges.md
+- **Project** — `[ServiceManager().Project()]` — Displays the Project selected on the service issue's Details tile. → functions-m-r.md § "Project Function (Script)"
+- **Property All Recurring Charges** — `[Class().FinancialProperty.PropertyAllRecurringCharges()]`; `[Property().PropertyAllRecurringCharges()]` — Displays the total value of all recurring charges in effect for the current tenants of the asset's financial property. → functions-m-r.md § "Property All Recurring Charges Function (Script)"
 - **Property Count** — `[OwnerProspect().PropertyCount]` — Displays the number of properties on the owner prospect's Properties pop-up.
 - **Property ID** — `[Class().FinancialProperty.PropertyID]`; `[Property().PropertyID]` — Displays the system-generated ID number for the asset's financial property.
 - **Property Image** — `[Class().FinancialProperty.PropertyImage]`; `[Property().PropertyImage]` — Displays a selected image uploaded to the asset's financial property details page.
 - **Property List** — `[OwnerProspect().PropertyList]` — Displays the list of properties (separated by commas) on the owner prospect's Properties pop-up.
-- **Property Recurring Charges** — `[Class().FinancialProperty.PropertyRecurringCharges()]`; `[Property().PropertyRecurringCharges()]` — Displays the total value of property-level recurring charges, as specified on the asset's financial property View Recurring Charges pop-up. → functions/Property-Recurring-Charges.md
+- **Property Recurring Charges** — `[Class().FinancialProperty.PropertyRecurringCharges()]`; `[Property().PropertyRecurringCharges()]` — Displays the total value of property-level recurring charges, as specified on the asset's financial property View Recurring Charges pop-up. → functions-m-r.md § "Property Recurring Charges Function (Script)"
 - **Property Type** — `[Class().FinancialProperty.PropertyType]`; `[Class().Marketing.PropertyType]`; `[Property().PropertyType]` — Displays the Property Type as entered on the asset's financial property General tile.
-- **Prospect Stage** — `[Prospect.ProspectStage()]` — Displays the current Stage as entered on the prospect's Lead Information tile. → functions/Prospect-Stage.md
+- **Prospect Stage** — `[Prospect.ProspectStage()]` — Displays the current Stage as entered on the prospect's Lead Information tile. → functions-m-r.md § "Prospect Stage Function (Script)"
 - **Purchase Date** — `[Asset().PurchaseDate]`; `[Class().Home().PurchaseDate]` — Displays the Purchase Date as entered on the asset's Details tile.
 - **Purchase Price** — `[Asset().PurchasePrice]`; `[Class().Home().PurchasePrice]` — Displays the Purchase Price as entered on the asset's Details tile.
-- **Quote Count** — `[Prospect.QuoteCount()]` — Displays the number of rent quotes associated with the prospect. → functions/Quote-Count.md
-- **Quote List** — `[Prospect.QuoteList()]` — Displays a list of rent quotes associated with the prospect. → functions/Quote-List.md
+- **Quote Count** — `[Prospect.QuoteCount()]` — Displays the number of rent quotes associated with the prospect. → functions-m-r.md § "Quote Count Function (Script)"
+- **Quote List** — `[Prospect.QuoteList()]` — Displays a list of rent quotes associated with the prospect. → functions-m-r.md § "Quote List Function (Script)"
 - **Recurring Charge Count** — `[Prospect.RentQuotes().RecurringChargeCount]` — Displays the number of selected recurring charges in the rent quote.
-- **Recurring Charge List** — `[Tenant().Lease().RecurringChargeList()]`; `[Tenant().RecurringChargeList()]` — Displays a list of all active recurring charges as listed on the tenant's View Recurring Charges pop-up for the specified lease. → functions/Recurring-Charge-List.md
+- **Recurring Charge List** — `[Tenant().Lease().RecurringChargeList()]`; `[Tenant().RecurringChargeList()]` — Displays a list of all active recurring charges as listed on the tenant's View Recurring Charges pop-up for the specified lease. → functions-m-r.md § "Recurring Charge List Function (Script)"
 - **Recurring Charge Posting Day** — `[Class().FinancialProperty.RecurringChargePostingDay]`; `[Property().RecurringChargePostingDay]` — Displays the Posting Day as entered on the asset's financial property Other Information tile.
-- **Recurring Charges** — `[Tenant().Lease().RecurringCharges()]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RecurringCharges]`; `[Tenant().RecurringCharges()]` — Displays the total sum of active recurring charges as listed on the tenant's View Recurring Charges pop-up for the specified lease. → functions/Recurring-Charges.md
-- **Recurring Charges List** — `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RecurringChargesList()]`; `[Prospect().RentQuotes().RecurringChargesList()]` — Displays recurring charges and the dates those new charges become active as specified on the tenant's most recent lease renewal offer. → functions/Recurring-Charges-List.md
-- **Reference** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).Reference]` — Displays the unique Reference value as entered on the loan receivable's details page on the General tile. → functions/Reference.md
-- **Reference** — `[Tenant().Lease().CAMExpenseAdjustment().Reference()]` — Displays the reference number in the Ref# column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Reference.md
+- **Recurring Charges** — `[Tenant().Lease().RecurringCharges()]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RecurringCharges]`; `[Tenant().RecurringCharges()]` — Displays the total sum of active recurring charges as listed on the tenant's View Recurring Charges pop-up for the specified lease. → functions-m-r.md § "Recurring Charges Function (Script)"
+- **Recurring Charges List** — `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RecurringChargesList()]`; `[Prospect().RentQuotes().RecurringChargesList()]` — Displays recurring charges and the dates those new charges become active as specified on the tenant's most recent lease renewal offer. → functions-m-r.md § "Recurring Charges List Function (Script)"
+- **Reference** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).Reference]` — Displays the unique Reference value as entered on the loan receivable's details page on the General tile. → functions-m-r.md § "Reference Function (Script)"
+- **Reference** — `[Tenant().Lease().CAMExpenseAdjustment().Reference()]` — Displays the reference number in the Ref# column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-m-r.md § "Reference Function (Script)"
 - **Renewal ID** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).RenewalID]` — Displays the system-generated renewal ID of the tenant's most recent lease renewal.
 - **Renewal Offer ID** — `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount - 1).RenewalOfferID]` — Displays the system-generated ID number assigned to the most recent lease renewal offer.
 - **Renewal Pricing** — `[Tenant().RenewalPricing()]` — Displays the price of the renewal associated with Rainmaker LRO.
@@ -512,11 +512,11 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Rent Period** — `[Prospect.RentPeriod]`; `[Tenant().RentPeriod]` — Displays whether Daily, Weekly, or Monthly is selected for the Rent Period field on the prospect's Reservation/Expected Lease Information tile.
 - **Rent Quote Property** — `[Prospect.RentQuotes().RentQuoteProperty]` — Displays the property that the prospect received the rent quote for.
 - **Rent Quote Unit** — `[Prospect.RentQuotes().RentQuoteUnit]` — Displays the unit that the prospect received the rent quote for.
-- **Rent Recurring Charges** — `[Tenant().Lease().RentRecurringCharges()]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RentRecurringCharges]`; `[Tenant().RentRecurringCharges()]` — Displays the total amount of active rent recurring charges as listed on the tenant's View Recurring Charges pop-up for the specified lease. → functions/Rent-Recurring-Charges.md
+- **Rent Recurring Charges** — `[Tenant().Lease().RentRecurringCharges()]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RentRecurringCharges]`; `[Tenant().RentRecurringCharges()]` — Displays the total amount of active rent recurring charges as listed on the tenant's View Recurring Charges pop-up for the specified lease. → functions-m-r.md § "Rent Recurring Charges Function (Script)"
 - **Rental Classification** — `[Class().Marketing.RentalClassification]` — Displays the Rental Classification as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Rental Type** — `[Class().Marketing.RentalType]` — Displays the Rental Type as entered in the Marketing Setup pop-up's Advanced Settings.
-- **Rented Square Footage** — `[Class().FinancialProperty.RentedSquareFootage()]`; `[Property().RentedSquareFootage()]` — Displays the total Square Footage as entered on the unit Miscellaneous tile for of all rented units at the asset's financial property. → functions/Rented-Square-Footage.md
-- **Requested Time Block** — `[ServiceManager().RequestedTimeBlock()]` — Displays the date and time of the time block that a tenant requested for maintenance scheduling. → functions/Requested-Time-Block.md
+- **Rented Square Footage** — `[Class().FinancialProperty.RentedSquareFootage()]`; `[Property().RentedSquareFootage()]` — Displays the total Square Footage as entered on the unit Miscellaneous tile for of all rented units at the asset's financial property. → functions-m-r.md § "Rented Square Footage Function (Script)"
+- **Requested Time Block** — `[ServiceManager().RequestedTimeBlock()]` — Displays the date and time of the time block that a tenant requested for maintenance scheduling. → functions-m-r.md § "Requested Time Block Function (Script)"
 - **Reservation Count** — `[Class().ReservationCount]` — Displays the number of recent reservations on the guest's account.
 - **Reservation Property** — `[Class().Reservation(ReservationCount - 1).ReservationProperty]` — Displays the name of the Property listed on the most recent reservation.
 - **Reservation Unit Name** — `[Class().Reservation(ReservationCount - 1).ReservationUnitName]` — Displays the name of the Unit listed on the most recent reservation.
@@ -524,55 +524,55 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Reserved** — `[Prospect.RentQuotes().Reserved]` — Displays True if a unit is reserved in association with this rent quote.
 - **Reserved Move In Date** — `[Prospect.ReservedMoveInDate]` — Displays the Reserved Move In date as entered in the prospect's Reservation/Expected Lease Information tile.
 - **Reserved Move Out Date** — `[Prospect.ReservedMoveOutDate]` — Displays the Reserved Move Out date as entered in the prospect's Reservation/Expected Lease Information tile.
-- **Reserved Quote Additional Recurring** — `[Prospect.ReservedQuoteAdditionalRecurring()]` — Displays the total of all selected recurring charges in the rent quote with the Reserved status, excluding the Rent amount. → functions/Reserved-Quote-Additional-Recurring.md
-- **Reserved Quote One-Time Charge** — `[Prospect.ReservedQuoteOneTimeCharge()]` — Displays the total amount of all one-time charges in the rent quote with the Reserved status. → functions/Reserved-Quote-One-Time-Charge.md
-- **Reserved Quote Rent** — `[Prospect.ReservedQuoteRent()]` — Displays the Rent amount entered in the rent quote with the Reserved status. → functions/Reserved-Quote-Rent.md
-- **Resolution** — `[ServiceManager().Resolution()]` — Displays the Resolution as entered on the service issue's Description tile. → functions/Resolution.md
+- **Reserved Quote Additional Recurring** — `[Prospect.ReservedQuoteAdditionalRecurring()]` — Displays the total of all selected recurring charges in the rent quote with the Reserved status, excluding the Rent amount. → functions-m-r.md § "Reserved Quote Additional Recurring Function (Script)"
+- **Reserved Quote One-Time Charge** — `[Prospect.ReservedQuoteOneTimeCharge()]` — Displays the total amount of all one-time charges in the rent quote with the Reserved status. → functions-m-r.md § "Reserved Quote One-Time Charge Function (Script)"
+- **Reserved Quote Rent** — `[Prospect.ReservedQuoteRent()]` — Displays the Rent amount entered in the rent quote with the Reserved status. → functions-m-r.md § "Reserved Quote Rent Function (Script)"
+- **Resolution** — `[ServiceManager().Resolution()]` — Displays the Resolution as entered on the service issue's Description tile. → functions-m-r.md § "Resolution Function (Script)"
 - **Resolve Action** — `[Violation().ResolveAction]` — Displays the text that specifies what must be done to remedy the violation as entered in the Action To Resolve field on the Violation Details tile.
-- **Right** — `[System.Right()]` — Returns a specified number of characters from the right side of a string. → functions/Right.md
-- **Right Trim** — `[System.RightTrim()]` — Returns a text string with the white space removed from the right of the first non-whitespace character. → functions/Right-Trim.md
-- **Round** — `[System.Round()]` — Processes a numeric value and rounds it to a specified level of precision. → functions/Round.md
+- **Right** — `[System.Right()]` — Returns a specified number of characters from the right side of a string. → functions-m-r.md § "Right Function (Script)"
+- **Right Trim** — `[System.RightTrim()]` — Returns a text string with the white space removed from the right of the first non-whitespace character. → functions-m-r.md § "Right Trim Function (Script)"
+- **Round** — `[System.Round()]` — Processes a numeric value and rounds it to a specified level of precision. → functions-m-r.md § "Round Function (Script)"
 - **Sale Amount** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).SaleAmount]` — Displays the Sale Amount as listed on the Loans Receivable page.
 - **Sale Price** — `[Asset().SalePrice]`; `[Class().Home().SalePrice]` — Displays the Sale Price as entered on the asset's Details tile.
-- **Sales** — `[Tenant().Lease().Sales()]` — Displays the total sales Amount as entered on the Retail Sales pop-up of the commercial lease for the month immediately preceding the specified or calculated date. → functions/Sales.md
-- **Sales Month** — `[Tenant().Lease().SalesMonth()]` — Displays the most recent month with data entered on the Retail Sales pop-up of the commercial lease immediately preceding the specified or calculated date. → functions/Sales-Month.md
+- **Sales** — `[Tenant().Lease().Sales()]` — Displays the total sales Amount as entered on the Retail Sales pop-up of the commercial lease for the month immediately preceding the specified or calculated date. → functions-s-z.md § "Sales Function (Script)"
+- **Sales Month** — `[Tenant().Lease().SalesMonth()]` — Displays the most recent month with data entered on the Retail Sales pop-up of the commercial lease immediately preceding the specified or calculated date. → functions-s-z.md § "Sales Month Function (Script)"
 - **Sales Rep** — `[OwnerProspect().SalesRep]` — Displays the name of the Sales Representative as selected on the owner prospect's Lead Information tile.
 - **Sales Rep Email** — `[OwnerProspect().SalesRepEmail]` — Displays the email address of the sales representative selected on the prospect's Lead Information tile.
 - **Sales Rep Fax Number** — `[OwnerProspect().SalesRepFaxNumber]` — Displays the fax number of the sales representative selected on the prospect's Lead Information tile.
 - **Sales Rep Phone Number** — `[OwnerProspect().SalesRepPhoneNumber]` — Displays the phone number of the sales representative selected on the prospect's Lead Information tile.
-- **Sales Year** — `[Tenant().Lease().SalesYear()]` — Displays the year with data entered on the Retail Sales pop-up of the commercial lease immediately preceding the specified or calculated date. → functions/Sales-Year.md
-- **Scheduled Date** — `[ServiceManager().ScheduledDate()]` — Displays the date entered in the Scheduled field of the issue. → functions/Scheduled-Date.md
+- **Sales Year** — `[Tenant().Lease().SalesYear()]` — Displays the year with data entered on the Retail Sales pop-up of the commercial lease immediately preceding the specified or calculated date. → functions-s-z.md § "Sales Year Function (Script)"
+- **Scheduled Date** — `[ServiceManager().ScheduledDate()]` — Displays the date entered in the Scheduled field of the issue. → functions-s-z.md § "Scheduled Date Function (Script)"
 - **Screening Count** — `[Tenant().ScreeningCount]`; `[Class().Contact().ScreeningCount]` — Displays the number of screening reports on the tenant’s History/Notes pop-up.
 - **Serial Number** — `[Asset().SerialNumber]`; `[Class().Home().SerialNumber]` — Displays the Serial Number as entered on the asset's Details tile.
 - **Service Agreement** — `[Asset().ServiceAgreement]`; `[Class().Home().ServiceAgreement]` — Displays Yes if Service Agreement is checked on the asset's Warranty/Maintenance tile.
 - **Service Agreement Expiration** — `[Asset().ServiceAgreementExpiration]`; `[Class().Home().ServiceAgreementExpiration]` — Displays the Service Expiration date as entered on the asset's Warranty/Maintenance tile.
 - **Service End Date** — `[Asset().ServiceEndDate]`; `[Class().Home().ServiceEndDate]` — Displays the Service Life End date as entered on the asset's View Asset Locations pop-up.
 - **Service Start Date** — `[Asset().ServiceStartDate]`; `[Class().Home().ServiceStartDate]` — Displays the Service Life Start date as entered on the asset's View Asset Locations pop-up.
-- **Set Adjustment Filter** — `[Tenant().Lease().CAMExpenseAdjustment().SetAdjustmentFilter()]` — Removes any filters applied to CAM expense adjustments associated with the lease. → functions/Set-Adjustment-Filter.md
+- **Set Adjustment Filter** — `[Tenant().Lease().CAMExpenseAdjustment().SetAdjustmentFilter()]` — Removes any filters applied to CAM expense adjustments associated with the lease. → functions-s-z.md § "Set Adjustment Filter Function (Script)"
 - **Set Contact Type Filter** — `[Tenant().SetContactTypeFilter]`; `[Vendor().SetContactTypeFilter]` — This function is designed to filter the total collection of contacts associated with the tenant based on the assigned parameter values.
-- **Set Script Invalid** — `[System.SetScriptInvalid()]` — Controls the output of a letter template in which it displays. → functions/Set-Script-Invalid.md
+- **Set Script Invalid** — `[System.SetScriptInvalid()]` — Controls the output of a letter template in which it displays. → functions-s-z.md § "Set Script Invalid Function (Script)"
 - **Short Name** — `[Class().FinancialProperty.ShortName]`; `[Job().ShortName]`; `[Property().ShortName]` — Displays the Short Name as entered on the asset's financial property General tile.
 - **Short Term Reservation ID** — `[Class().Reservation(ReservationCount - 1).ShortTermReservationID]` — Displays the internally generated reservation ID of the most recent reservation.
 - **Show On Bill** — `[Class().Contact().ShowOnBill]`; `[Tenant().ContactByType().ShowOnBill]` — Displays 1 if Show On Statement/Labels is checked on the contact's View Contacts pop-up.
 - **Sign Date** — `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).SignDate]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).SignDate]` — Displays the Lease Sign date of the tenant's most recent lease renewal.
-- **Signature On File** — `[ServiceManager().SignatureOnFile()]` — Displays whether a service issue linked to a property, tenant, prospect, or unit has the Signature on file field checked. → functions/Signature-on-File.md
-- **Site Classification** — `[Class().Unit().SiteClassification()]` — Displays the site classification assigned to the unit, as shown on the unit's details page. → functions/Site-Classification.md
-- **Site Classification Count** — `[Class().Unit().SiteClassificationCount()]` — Displays the number of site classifications associated with the home-type asset located at the unit. → functions/Site-Classification-Count.md
-- **Site Classification List** — `[Class().Unit().SiteClassificationList()]` — Displays the list of site classifications assigned to the unit, as shown on the unit's details page. → functions/Site-Classification-List.md
+- **Signature On File** — `[ServiceManager().SignatureOnFile()]` — Displays whether a service issue linked to a property, tenant, prospect, or unit has the Signature on file field checked. → functions-s-z.md § "Signature On File Function (Script)"
+- **Site Classification** — `[Class().Unit().SiteClassification()]` — Displays the site classification assigned to the unit, as shown on the unit's details page. → functions-s-z.md § "Site Classification Function (Script)"
+- **Site Classification Count** — `[Class().Unit().SiteClassificationCount()]` — Displays the number of site classifications associated with the home-type asset located at the unit. → functions-s-z.md § "Site Classification Count Function (Script)"
+- **Site Classification List** — `[Class().Unit().SiteClassificationList()]` — Displays the list of site classifications assigned to the unit, as shown on the unit's details page. → functions-s-z.md § "Site Classification List Function (Script)"
 - **Size** — `[Tenant().Pet().Size]` — Displays the Size entered on the tenant or prospect's details page on the Pets tile.
 - **Slide Outs** — `[Unit().SlideOuts]` — Displays the value of the RV slide outs allowed at the unit as listed on the unit's RV/Campground Information tile.
 - **Source** — `[Class().Reservation(ReservationCount - 1).Source]` — Displays the source from which the most recent reservation was made.
-- **Stage Count** — `[Prospect.StageCount()]`; `[Violation().StageCount]` — Displays the current stage number of the prospect as they progress through the leasing process. → functions/Stage-Count.md
-- **Stage List** — `[Prospect.StageList()]` — Displays the description, date, and time of the current stage as entered on the prospect's Lead Information tile. → functions/Stage-List.md
+- **Stage Count** — `[Prospect.StageCount()]`; `[Violation().StageCount]` — Displays the current stage number of the prospect as they progress through the leasing process. → functions-s-z.md § "Stage Count Function (Script)"
+- **Stage List** — `[Prospect.StageList()]` — Displays the description, date, and time of the current stage as entered on the prospect's Lead Information tile. → functions-s-z.md § "Stage List Function (Script)"
 - **Stage Number** — `[Violation().Stage().StageNumber]` — Displays the current stage's sequential number as listed in the # column on the violation's View Stage pop-up.
-- **Start Date** — `[Tenant().Lease().Insurance().StartDate]`; `[Job().StartDate]`; `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).StartDate]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).StartDate]`; `[Tenant().Eviction().StartDate]` — Displays the Start Date associated with the policy on the tenant's primary lease in the m/d/yyyy format. → functions/Start-Date.md
-- **Start Date** — `[Tenant().Lease().CAMExpenseAdjustment().StartDate()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Start-Date.md
+- **Start Date** — `[Tenant().Lease().Insurance().StartDate]`; `[Job().StartDate]`; `[Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).StartDate]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).StartDate]`; `[Tenant().Eviction().StartDate]` — Displays the Start Date associated with the policy on the tenant's primary lease in the m/d/yyyy format. → functions-s-z.md § "Start Date Function (Script)"
+- **Start Date** — `[Tenant().Lease().CAMExpenseAdjustment().StartDate()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-s-z.md § "Start Date Function (Script)"
 - **Starting Payment Number** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).StartingPaymentNumber]` — Displays the Starting Payment # for the loan receivable.
 - **State** — `[Class().Address().State]`; `[Class().Contact().Screening.State]`; `[Class().Contact().IncomeVerification.State]` — Displays the state of the default address for the specified class.
-- **Status** — `[ServiceManager().Status()]` — Displays the Status selected on the service issue's Details tile. → functions/Status.md
-- **Status** — `[Class().Marketing.Status]`; `[OwnerProspect().Status]`; `[Prospect.Status]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).Status]`; `[Tenant().Status]`; `[Class().Contact().IncomeVerification.Status]` — Displays the selection in the Status field in Rent Manager. → functions/Status.md
-- **Status History** — `[Asset().StatusHistory()]`; `[Class().Home().StatusHistory()]` — Displays the current and past statuses as listed on the asset's View Asset Status pop-up. → functions/Status-History.md
-- **Status History Count** — `[Asset().StatusHistoryCount()]`; `[Class().Home().StatusHistoryCount()]` — Displays the number of current and past statuses as listed on the asset's View Asset Status pop-up. → functions/Status-History-Count.md
+- **Status** — `[ServiceManager().Status()]` — Displays the Status selected on the service issue's Details tile. → functions-s-z.md § "Status Function (Script)"
+- **Status** — `[Class().Marketing.Status]`; `[OwnerProspect().Status]`; `[Prospect.Status]`; `[Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).Status]`; `[Tenant().Status]`; `[Class().Contact().IncomeVerification.Status]` — Displays the selection in the Status field in Rent Manager. → functions-s-z.md § "Status Function (Script)"
+- **Status History** — `[Asset().StatusHistory()]`; `[Class().Home().StatusHistory()]` — Displays the current and past statuses as listed on the asset's View Asset Status pop-up. → functions-s-z.md § "Status History Function (Script)"
+- **Status History Count** — `[Asset().StatusHistoryCount()]`; `[Class().Home().StatusHistoryCount()]` — Displays the number of current and past statuses as listed on the asset's View Asset Status pop-up. → functions-s-z.md § "Status History Count Function (Script)"
 - **STR Marketing Description** — `[Unit().STRMarketingDescription]` — Displays the unit's Marketing Description as entered on the unit's details page in the Miscellaneous section.
 - **Street** — `[Class().Contact().Screening.Street]`; `[Class().Contact().IncomeVerification.Street]` — Displays the street in the associated screening for the specified contact and class.
 - **Street 1** — `[Class().Address().Street1]` — Displays the first line of the street of the default address for the specified class.
@@ -580,78 +580,78 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 - **Submitted Date** — `[Class().Contact().Screening.SubmittedDate]`; `[Class().Contact().IncomeVerification.SubmittedDate]` — Displays the submitted date in the associated screening for the specified contact and class.
 - **Tab** — `[System.Tab]` — Inserts a tab in the results at the location of the statement.
 - **Tax ID** — `[Class().FinancialProperty.TaxID]`; `[Owner().TaxID]`; `[Class().PrimaryOwner.TaxID]`; `[Property().TaxID]`; `[Vendor().TaxID]` — Displays the Property Tax ID as entered on the asset's financial property Other Information tile.
-- **Tenant Count** — `[Class().FinancialProperty.TenantCount()]`; `[Property().TenantCount()]`; `[Unit().TenantCount()]`; `[Tenant().Unit().TenantCount()]` — Displays the total number of tenants associated with the asset's financial property. → functions/Tenant-Count.md
+- **Tenant Count** — `[Class().FinancialProperty.TenantCount()]`; `[Property().TenantCount()]`; `[Unit().TenantCount()]`; `[Tenant().Unit().TenantCount()]` — Displays the total number of tenants associated with the asset's financial property. → functions-s-z.md § "Tenant Count Function (Script)"
 - **Tenant List** — `[Class().FinancialProperty.TenantList]`; `[Property().TenantList]`; `[Unit().TenantList]` — Displays the full names of all current tenants, past tenants, prospects, and lost prospects associated with the asset's financial property.
 - **Tenant Loan Count** — `[Tenant().TenantLoanCount]` — Displays the total number of owner-financed loans associated with the tenant's account.
-- **Tenant Note** — `[Tenant().Lease().CAMExpenseAdjustment().TenantNote()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Tenant-Note.md
+- **Tenant Note** — `[Tenant().Lease().CAMExpenseAdjustment().TenantNote()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-s-z.md § "Tenant Note Function (Script)"
 - **Term** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).Term]` — Displays the number of months in the Term as listed on the loan receivable's scoreboard.
-- **Time** — `[System.Time()]` — Displays the current system time in the specified format. → functions/Time.md
-- **Title** — `[ServiceManager().Title()]` — | | | --- | |   Displays the Title as entered on the Issue details page. → functions/Title.md
+- **Time** — `[System.Time()]` — Displays the current system time in the specified format. → functions-s-z.md § "Time Function (Script)"
+- **Title** — `[ServiceManager().Title()]` — | | | --- | |   Displays the Title as entered on the Issue details page. → functions-s-z.md § "Title Function (Script)"
 - **Title Status** — `[Asset().TitleStatus]`; `[Class().Home().TitleStatus]` — Displays the current and past title statuses for the asset's title.
-- **Title Status History** — `[Asset().TitleStatusHistory()]`; `[Class().Home().TitleStatusHistory()]` — Displays the number of current and past title statuses as entered on the asset's Details tile. → functions/Title-Status-History.md
-- **Total Amount** — `[Tenant().Lease().CAMExpenseAdjustment().TotalAmount()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Total-Amount.md
-- **Total Bills** — `[Vendor().TotalBills()]` — Displays the total amount of bills posted to the Vendor Transactions pop-up. → functions/Total-Bills.md
+- **Title Status History** — `[Asset().TitleStatusHistory()]`; `[Class().Home().TitleStatusHistory()]` — Displays the number of current and past title statuses as entered on the asset's Details tile. → functions-s-z.md § "Title Status History Function (Script)"
+- **Total Amount** — `[Tenant().Lease().CAMExpenseAdjustment().TotalAmount()]` — Examines the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-s-z.md § "Total Amount Function (Script)"
+- **Total Bills** — `[Vendor().TotalBills()]` — Displays the total amount of bills posted to the Vendor Transactions pop-up. → functions-s-z.md § "Total Bills Function (Script)"
 - **Total Calls** — `[Prospect.TotalCalls]` — Displays the total number of calls as listed on the prospect's History/Notes pop-up.
-- **Total Charged** — `[Class().Reservation(ReservationCount - 1).TotalCharged]` — Displays the total amount of charges, including taxes and fees, due for the most recent reservation. → functions/Total-Charged.md
-- **Total Charged** — `[Owner().TotalCharged()]`; `[Class().PrimaryOwner.TotalCharged()]`; `[Tenant().Lease().TotalCharged()]`; `[Tenant().TotalCharged()]` — Displays the total amount of charges posted to the owner's Management Company pop-up. → functions/Total-Charged.md
-- **Total Credits** — `[Class().FinancialProperty.TotalCredits()]`; `[Property().TotalCredits()]`; `[Owner().TotalCredits()]`; `[Class().PrimaryOwner.TotalCredits()]`; `[Tenant().Lease().TotalCredits()]`; `[Tenant().TotalCredits()]` (+more) — Displays the total amount of credits posted for all tenants associated with the asset's financial property. → functions/Total-Credits.md
+- **Total Charged** — `[Class().Reservation(ReservationCount - 1).TotalCharged]` — Displays the total amount of charges, including taxes and fees, due for the most recent reservation. → functions-s-z.md § "Total Charged Function (Script)"
+- **Total Charged** — `[Owner().TotalCharged()]`; `[Class().PrimaryOwner.TotalCharged()]`; `[Tenant().Lease().TotalCharged()]`; `[Tenant().TotalCharged()]` — Displays the total amount of charges posted to the owner's Management Company pop-up. → functions-s-z.md § "Total Charged Function (Script)"
+- **Total Credits** — `[Class().FinancialProperty.TotalCredits()]`; `[Property().TotalCredits()]`; `[Owner().TotalCredits()]`; `[Class().PrimaryOwner.TotalCredits()]`; `[Tenant().Lease().TotalCredits()]`; `[Tenant().TotalCredits()]` (+more) — Displays the total amount of credits posted for all tenants associated with the asset's financial property. → functions-s-z.md § "Total Credits Function (Script)"
 - **Total Emails** — `[Prospect.TotalEmails]` — Displays the total number of emails as listed on the prospect's History/Notes pop-up
 - **Total History Items** — `[Prospect.TotalHistoryItems]` — Displays the total number of notes as listed on the prospect's History/Notes pop-up.
-- **Total Hours** — `[ServiceManager().TotalHours()]` — Displays the total hours spent on the service issue as displayed on the Details tile. → functions/Total-Hours.md
-- **Total Other Charges** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).TotalOtherCharges()]` — Displays the total amount of all charges listed in the loan's Loan Other Charges pop-up. → functions/Total-Other-Charges.md
-- **Total Paid** — `[Vendor().TotalPaid()]` — Displays the total amount of payments made with a Checks payment method as listed on the Vendor Transactions pop-up. → functions/Total-Paid.md
+- **Total Hours** — `[ServiceManager().TotalHours()]` — Displays the total hours spent on the service issue as displayed on the Details tile. → functions-s-z.md § "Total Hours Function (Script)"
+- **Total Other Charges** — `[Tenant().Loan(Tenant.TenantLoanCount()-1).TotalOtherCharges()]` — Displays the total amount of all charges listed in the loan's Loan Other Charges pop-up. → functions-s-z.md § "Total Other Charges Function (Script)"
+- **Total Paid** — `[Vendor().TotalPaid()]` — Displays the total amount of payments made with a Checks payment method as listed on the Vendor Transactions pop-up. → functions-s-z.md § "Total Paid Function (Script)"
 - **Total Payment** — `[Vendor().TotalPayment]` — Displays the total amount of payments received on specified charge types within a date range for the vendor.
-- **Total Payments** — `[Owner().TotalPayments()]`; `[Class().PrimaryOwner.TotalPayments()]`; `[Tenant().Lease().TotalPayments()]`; `[Tenant().TotalPayments()]` — Displays the total amount of payments posted to the owner's Management Company pop-up. → functions/Total-Payments.md
-- **Total Reserve** — `[Owner().TotalReserve()]`; `[Class().PrimaryOwner.TotalReserve()]` — Displays the total Reserve amount as entered on the owner's Ownerships pop-up. → functions/Total-Reserve.md
+- **Total Payments** — `[Owner().TotalPayments()]`; `[Class().PrimaryOwner.TotalPayments()]`; `[Tenant().Lease().TotalPayments()]`; `[Tenant().TotalPayments()]` — Displays the total amount of payments posted to the owner's Management Company pop-up. → functions-s-z.md § "Total Payments Function (Script)"
+- **Total Reserve** — `[Owner().TotalReserve()]`; `[Class().PrimaryOwner.TotalReserve()]` — Displays the total Reserve amount as entered on the owner's Ownerships pop-up. → functions-s-z.md § "Total Reserve Function (Script)"
 - **Total Visit** — `[Prospect.TotalVisit]` — Displays the total number of visits as listed on the prospect's History/Notes pop-up.
 - **Track Financials** — `[Asset().TrackFinancials]`; `[Class().Home().TrackFinancials]` — Displays True if Track Financials is checked on the asset's General tile; otherwise, False displays.
-- **Transactions** — `[Owner().Transactions()]`; `[Class().PrimaryOwner.Transactions()]`; `[Tenant().Lease().Transactions()]`; `[Tenant().Transactions()]`; `[Class().Reservation(ReservationCount - 1).Transactions]` — Displays each transaction associated with the owner within a specified date range. → functions/Transactions.md
-- **Trim** — `[System.Trim()]` — Returns a text string with the white space removed from the left of the first non-whitespace character and the white space removed from the right of the last non-whitespace character. → functions/Trim.md
+- **Transactions** — `[Owner().Transactions()]`; `[Class().PrimaryOwner.Transactions()]`; `[Tenant().Lease().Transactions()]`; `[Tenant().Transactions()]`; `[Class().Reservation(ReservationCount - 1).Transactions]` — Displays each transaction associated with the owner within a specified date range. → functions-s-z.md § "Transactions Function (Script)"
+- **Trim** — `[System.Trim()]` — Returns a text string with the white space removed from the left of the first non-whitespace character and the white space removed from the right of the last non-whitespace character. → functions-s-z.md § "Trim Function (Script)"
 - **Type Description** — `[Asset().TypeDescription]`; `[Class().Contact().TypeDescription]`; `[Tenant().ContactByType().TypeDescription]`; `[Class().Home().TypeDescription]` — Displays the Description as entered on the Asset Type Details pop-up.
 - **Type Name** — `[Class().Contact().TypeName]`; `[Tenant().ContactByType().TypeName]` — Displays the Type name selected on the contact's View Contacts pop-up.
-- **Type** — `[Class().Address().Type]`; `[Asset().Type]`; `[Class().Home().Type]`; `[Tenant().Lease().Insurance().Type]`; `[Class().PhoneNumber().Type]` — Displays the address type Label for the default address for the specified class. → functions/Type.md
-- **Type** — `[Tenant().Lease().CAMExpenseAdjustment().Type()]` — Displays the type of adjustment (Amortization or One-time) in the Type column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions/Type.md
-- **Unit Count** — `[Class().FinancialProperty.UnitCount()]`; `[OwnerProspect().UnitCount()]`; `[Property().UnitCount()]`; `[Tenant().UnitCount]` — Displays the total number of active and inactive units associated with the asset's financial property. → functions/Unit-Count.md
+- **Type** — `[Class().Address().Type]`; `[Asset().Type]`; `[Class().Home().Type]`; `[Tenant().Lease().Insurance().Type]`; `[Class().PhoneNumber().Type]` — Displays the address type Label for the default address for the specified class. → functions-s-z.md § "Type Function (Script)"
+- **Type** — `[Tenant().Lease().CAMExpenseAdjustment().Type()]` — Displays the type of adjustment (Amortization or One-time) in the Type column of the lease's first-listed adjustment on the CAM Expense Adjustments page. → functions-s-z.md § "Type Function (Script)"
+- **Unit Count** — `[Class().FinancialProperty.UnitCount()]`; `[OwnerProspect().UnitCount()]`; `[Property().UnitCount()]`; `[Tenant().UnitCount]` — Displays the total number of active and inactive units associated with the asset's financial property. → functions-s-z.md § "Unit Count Function (Script)"
 - **Unit Length** — `[Unit().UnitLength]` — Displays the length listed on the unit's RV / Campground Information tile.
-- **Unit List** — `[Class().FinancialProperty.UnitList()]`; `[Property().UnitList()]`; `[Tenant().UnitList]` — Displays the Name of every active and inactive unit associated with the asset's financial property. → functions/Unit-List.md
+- **Unit List** — `[Class().FinancialProperty.UnitList()]`; `[Property().UnitList()]`; `[Tenant().UnitList]` — Displays the Name of every active and inactive unit associated with the asset's financial property. → functions-s-z.md § "Unit List Function (Script)"
 - **Unit Number** — `[Class().Marketing.UnitNumber]` — Displays the Unit Number as entered on the Marketing Setup pop-up in the Listing Details section.
 - **Unit Type Count** — `[Prospect.UnitTypeCount]` — Displays the number of preferred unit types as specified on the prospect's Preferences tile.
 - **Unit Type ID** — `[Unit().UnitType.UnitTypeID]` — Displays the system generated unit type ID for the unit type.
-- **Unit Type Image** — `[Unit().UnitType.UnitTypeImage()]` — Displays a selected image uploaded to the unit type details page. → functions/Unit-Type-Image.md
+- **Unit Type Image** — `[Unit().UnitType.UnitTypeImage()]` — Displays a selected image uploaded to the unit type details page. → functions-s-z.md § "Unit Type Image Function (Script)"
 - **Unit Type List** — `[Prospect.UnitTypeList]` — Displays a list of preferred unit types as specified on the prospect's Preferences tile.
 - **Unit Type Name** — `[Prospect.UnitTypeName]` — Displays the name of a preferred unit type as specified on the prospect's Preferences tile.
-- **Unit User Defined Field** — `[Prospect.UnitUserDefinedField()]` — Displays the value or name associated with a unit-type user defined field as specified on the prospect's Unit User Defined Information tile. → functions/Unit-User-Defined-Field.md
+- **Unit User Defined Field** — `[Prospect.UnitUserDefinedField()]` — Displays the value or name associated with a unit-type user defined field as specified on the prospect's Unit User Defined Information tile. → functions-s-z.md § "Unit User Defined Field Function (Script)"
 - **Unit User Defined Field Count** — `[Prospect.UnitUserDefinedFieldCount]` — Displays the number of unit-type user defined fields specified on the prospect's Unit User Defined Information tile.
 - **Unit User Defined Field List** — `[Prospect.UnitUserDefinedFieldList]` — Displays a list of unit-type user defined fields (separated by commas) specified on the prospect's Unit User Defined Information tile.
 - **Unit Width** — `[Unit().UnitWidth]` — Displays the width listed on the unit's RV / Campground Information tile.
-- **Update Date** — `[ServiceManager().UpdateDate()]`; `[Tenant().UpdateDate]`; `[Vendor().UpdateDate]`; `[Violation().UpdateDate]` — Displays the most recent date and time that the service issue was updated and saved. → functions/Update-Date.md
+- **Update Date** — `[ServiceManager().UpdateDate()]`; `[Tenant().UpdateDate]`; `[Vendor().UpdateDate]`; `[Violation().UpdateDate]` — Displays the most recent date and time that the service issue was updated and saved. → functions-s-z.md § "Update Date Function (Script)"
 - **Update User** — `[Tenant().UpdateUser]` — Displays the name of the user who last updated and saved the tenant's account.
-- **Upper Case** — `[System.UpperCase()]` — Returns a text string converted to upper case. → functions/Upper-Case.md
-- **User Defined Field** — `[Asset().UserDefinedField()]`; `[Class().Contact().UserDefinedField()]`; `[System.CurrentUser.UserDefinedField()]`; `[Class().Home().UserDefinedField()]`; `[Job().UserDefinedField()]`; `[Tenant().Loan(Tenant.TenantLoanCount()-1).UserDefinedField()]` (+more) — Displays the value of the asset-type user defined field (UDF). → functions/User-Defined-Field.md
+- **Upper Case** — `[System.UpperCase()]` — Returns a text string converted to upper case. → functions-s-z.md § "Upper Case Function (Script)"
+- **User Defined Field** — `[Asset().UserDefinedField()]`; `[Class().Contact().UserDefinedField()]`; `[System.CurrentUser.UserDefinedField()]`; `[Class().Home().UserDefinedField()]`; `[Job().UserDefinedField()]`; `[Tenant().Loan(Tenant.TenantLoanCount()-1).UserDefinedField()]` (+more) — Displays the value of the asset-type user defined field (UDF). → functions-s-z.md § "User Defined Field Function (Script)"
 - **User Full Name** — `[System.CurrentUser.UserFullName]`; `[System.UserFullName]` — Displays the first and last name of the user currently logged in to Rent Manager.
 - **User Name** — `[System.CurrentUser.UserName]`; `[System.UserName]` — Displays the username of the user currently logged in to Rent Manager.
-- **Utility Readings History** — `[Tenant().UtilityReadingsHistory()]` — Displays the tenant's metered utilities information based on the metered utility charge type as of a specified date. → functions/Utility-Readings-History.md
-- **Vacant Unit Count** — `[Class().FinancialProperty.VacantUnitCount()]`; `[Property().VacantUnitCount()]` — Displays the total number of vacant units associated with the asset's financial property. → functions/Vacant-Unit-Count.md
-- **Vacant Unit List** — `[Class().FinancialProperty.VacantUnitList()]`; `[Property().VacantUnitList()]` — Displays the Name of every vacant unit associated with the asset's financial property. → functions/Vacant-Unit-List.md
+- **Utility Readings History** — `[Tenant().UtilityReadingsHistory()]` — Displays the tenant's metered utilities information based on the metered utility charge type as of a specified date. → functions-s-z.md § "Utility Readings History Function (Script)"
+- **Vacant Unit Count** — `[Class().FinancialProperty.VacantUnitCount()]`; `[Property().VacantUnitCount()]` — Displays the total number of vacant units associated with the asset's financial property. → functions-s-z.md § "Vacant Unit Count Function (Script)"
+- **Vacant Unit List** — `[Class().FinancialProperty.VacantUnitList()]`; `[Property().VacantUnitList()]` — Displays the Name of every vacant unit associated with the asset's financial property. → functions-s-z.md § "Vacant Unit List Function (Script)"
 - **Vacate Date** — `[Tenant().Eviction().VacateDate]` — Displays the date by which the tenant must vacate the unit after a judgment is rendered in the eviction case.
-- **Vendor** — `[ServiceManager().Vendor()]` — Display the Vendor selected on the service issue's Details. → functions/Vendor.md
+- **Vendor** — `[ServiceManager().Vendor()]` — Display the Vendor selected on the service issue's Details. → functions-s-z.md § "Vendor Function (Script)"
 - **Vendor ID** — `[Vendor().VendorID]` — Displays the system-generated vendor ID number.
 - **Vendor Name** — `[Asset().VendorName]`; `[Class().Home().VendorName]` — Displays the Vendor as entered on the asset's Details tile.
 - **Violation Count** — `[Class().Violation().ViolationCount]` — Displays the total number of violations associated with the tenant or unit.
 - **Violation Date** — `[Violation().ViolationDate]` — Displays the Violation Date date as listed on the Violation Details tile.
 - **Violation ID** — `[Violation().ViolationID]` — Displays the system-generated violation ID number.
-- **Violation List** — `[Class().Violation().ViolationList()]` — Displays the Code, Category, and Escalation Date for all violations associated with the tenant or unit. → functions/Violation-List.md
+- **Violation List** — `[Class().Violation().ViolationList()]` — Displays the Code, Category, and Escalation Date for all violations associated with the tenant or unit. → functions-s-z.md § "Violation List Function (Script)"
 - **Virtual Tour URL/ Filepath** — `[Class().Marketing.VirtualTourURL_Filepath]` — Displays the Virtual Tour URL as entered in the Marketing Setup pop-up's Advanced Settings.
 - **Warranty Expiration Date** — `[Asset().WarrantyExpirationDate]`; `[Class().Home().WarrantyExpirationDate]` — Displays the Warranty Expiration as entered on the asset's Warranty/Maintenance tile.
 - **Warranty Info** — `[Asset().WarrantyInfo]`; `[Class().Home().WarrantyInfo]` — Displays the Warranty Information as entered on the asset's Warranty/Maintenance tile.
-- **While** — `[System.While()]` — Tests a specified condition and executes a script statement repeatedly in a loop while the condition evaluates as true (or <>0). → functions/While.md
-- **Work Order** — `[ServiceManager().WorkOrder()]` — Displays information from a line item on the service issue's Work Orders Table tile. → functions/Work-Order.md
-- **Work Order Count** — `[ServiceManager().WorkOrderCount()]` — Displays the number of line items on the service issue's Work Orders Table tile. → functions/Work-Order-Count.md
+- **While** — `[System.While()]` — Tests a specified condition and executes a script statement repeatedly in a loop while the condition evaluates as true (or <>0). → functions-s-z.md § "While Function (Script)"
+- **Work Order** — `[ServiceManager().WorkOrder()]` — Displays information from a line item on the service issue's Work Orders Table tile. → functions-s-z.md § "Work Order Function (Script)"
+- **Work Order Count** — `[ServiceManager().WorkOrderCount()]` — Displays the number of line items on the service issue's Work Orders Table tile. → functions-s-z.md § "Work Order Count Function (Script)"
 - **Workers Comp Expiration Date** — `[Vendor().WorkersCompExpirationDate]` — Displays the Workers Comp Expiration Date as listed on the vendor Miscellaneous tile.
 - **Workflow Solution Code** — `[Class().Contact().Screening.WorkflowSolutionCode]` — Displays the workflow solution code in the associated screening for the specified contact and class.
 - **Workflow Solution Text** — `[Class().Contact().Screening.WorkflowSolutionText]` — Displays the workflow solution text explaining the workflow solution code in the associated screening for the specified contact and class.
 - **Writ Date** — `[Tenant().Eviction().WritDate]` — Displays the date that the eviction case was ruled in favor of the landlord, if applicable.
-- **Year** — `[System.Year()]` — Returns the year component of a date value. → functions/Year.md
+- **Year** — `[System.Year()]` — Returns the year component of a date value. → functions-s-z.md § "Year Function (Script)"
 
 ## Tool-specific functions
 
@@ -665,72 +665,72 @@ Grep this file first, e.g. `grep -i "balance" function-index.md`.
 
 ## Functions with detail pages not listed in the main catalog
 
-- **Amenity** — `[Prospect().Amenity()]`; `[Unit().Amenity()]`; `[Property().Amenity()]`; `[Amenity("","Comment")]`; `[Amenity("","Name")]`; `[Amenity("","Price")]` — This function displays information about an amenity preferred by a tenant. → functions/Amenity.md
-- **Country** —  — We're excited about this new update, and documentation is on the way! Check back soon for help with this release. → functions/Country.md
-- **Days Vacant** — `[Unit().DaysVacant()]` — This function displays the number of days the unit has been vacant as of a given date or for a given date range. → functions/Days-Vacant.md
-- **Encrypted Text User Defined Field** — `[Asset().UserDefinedField()]`; `[Class().Contact().UserDefinedField()]`; `[CurrentUser.UserDefinedField()]`; `[Class().Home().UserDefinedField()]`; `[Job().UserDefinedField()]`; `[Tenant().Lease().UserDefinedField()]` — This function displays the information entered for the specified user defined field with a field type of Encrypted Text selected. → functions/Encrypted-Text-User-Defined-Field.md
-- **History Count** — `[Asset().HistoryCount()]`; `[Tenant().Eviction().HistoryCount()]`; `[Class().Home().HistoryCount()]`; `[Job().HistoryCount()]`; `[Owner().HistoryCount()]`; `[OwnerProspect().HistoryCount()]` — This function displays the number of history/note items for the specified account based on the parameters selected. → functions/History-Count.md
-- **Image Count** — `[Asset().ImageCount()]`; `[Class().FinancialProperty.ImageCount()]`; `[Class().Home().ImageCount()]`; `[Class().Marketing.ImageCount()]`; `[Property().ImageCount()]`; `[Unit().ImageCount()]` — This function displays the number of images for the entity, as shown on the Images tile. → functions/Image-Count.md
-- **Image URL** — `[Asset().ImageURL()]`; `[Class().FinancialProperty.ImageURL()]`; `[Class().Home().ImageURL()]`; `[Class().Marketing.ImageURL()]`; `[Property().ImageURL()]`; `[Unit().ImageURL()]` — This function displays the web address of the selected image of the entity, as shown on the details page. → functions/Image-URL.md
-- **Last Move Out** — `[Unit().LastMoveOut()]` — This function displays the last move-out date for the unit as entered in the Move Out Date column on the unit's Occupancy tile. → functions/Last-Move-Out.md
-- **Market Rent** — `[Asset().MarketRent]`; `[Class().FinancialProperty.MarketRent()]`; `[Class().Home().MarketRent]`; `[Property().MarketRent()]`; `[Unit().MarketRent()]` — This function displays the market rent as of a specified date for the selected unit. → functions/Market-Rent.md
-- **Move In Count** — `[Unit().MoveInCount()]` — This function displays the number of move ins for the unit as entered in the Move In Date column on the unit Occupancy tile. → functions/Move-In-Count.md
-- **Move Out Count** — `[Unit().MoveOutCount()]` — This function displays the number of move outs for the unit as entered in the Move Out Date column on the unit Occupancy tile. → functions/Move-Out-Count.md
-- **Note** — `[Asset().History().Note()]`; `[Eviction().History().Note()]`; `[Class().Home().History().Note()]`; `[Job().History().Note()]`; `[Owner().History().Note()]`; `[OwnerProspect().History().Note()]` — The Note function displays information about a single history/note item on the selected entity. → functions/Note.md
-- **Security Deposit Charged** — `[Class().FinancialProperty.SecurityDepositCharged()]`; `[Owner().SecurityDepositCharged()]`; `[Owner().Partner().SecurityDepositCharged()]`; `[Class().PrimaryOwner.SecurityDepositCharged()]`; `[Property().SecurityDepositCharged()]`; `[Unit().SecurityDepositCharged()]` — This function displays the total amount of security deposit charges for the selected entity as of a specified date. → functions/Security-Deposit-Charged.md
-- **Security Deposit Held** — `[Class().FinancialProperty.SecurityDepositHeld()]`; `[Tenant().Lease().SecurityDepositHeld()]`; `[Owner().SecurityDepositHeld()]`; `[Owner().Partner().SecurityDepositHeld()]`; `[Class().PrimaryOwner.SecurityDepositHeld()]`; `[Property().SecurityDepositHeld()]` — This function displays the amount of the security deposits held by the management company for the selected entity as of a specified date and/or for a specified unit. → functions/Security-Deposit-Held.md
-- **Security Deposit Received** — `[Class().FinancialProperty.SecurityDepositReceived()]`; `[Owner().SecurityDepositReceived()]`; `[Owner().Partner().SecurityDepositReceived()]`; `[Class().PrimaryOwner.SecurityDepositReceived()]`; `[Property().SecurityDepositReceived()]`; `[Unit().SecurityDepositReceived()]` — This function displays the total amount of security deposits received for the selected entity as of a specified date. → functions/Security-Deposit-Received.md
-- **Security Deposit Refunded** — `[Class().FinancialProperty.SecurityDepositRefunded()]`; `[Owner().SecurityDepositRefunded()]`; `[Owner().Partner().SecurityDepositRefunded()]`; `[Class().PrimaryOwner.SecurityDepositRefunded()]`; `[Property().SecurityDepositRefunded()]`; `[Unit().SecurityDepositRefunded()]` — This function displays the total amount of the security deposits refunded for the selected entity as of a specified date. → functions/Security-Deposit-Refunded.md
-- **Set History Filter** — `[Asset().SetHistoryFilter()]`; `[Tenant().Eviction().SetHistoryFilter()]`; `[Class().Home().SetHistoryFilter()]`; `[Job().SetHistoryFilter()]`; `[Owner().SetHistoryFilter()]`; `[OwnerProspect().SetHistoryFilter()]` — This function filters history items associated with the selected entity based on the assigned parameter values. → functions/Set-History-Filter.md
-- **Total Accounts** — `[Unit().TotalAccounts()]` — This function displays the number of tenant accounts associated with the selected unit as of a specified date. → functions/Total-Accounts.md
-- **Total Allocations** — `[Class().FinancialProperty.TotalAllocations()]`; `[Tenant().Lease().TotalAllocations()]`; `[Property().TotalAllocations()]`; `[Tenant().TotalAllocations()]`; `[Unit().TotalAllocations()]` — This function displays the total value of applied allocations for the specified class. → functions/Total-Allocations.md
-- **Total Occupants** — `[Unit().TotalOccupants()]` — This function displays the total number of contacts for all tenants occupying the unit of the selected lease as of a specified date. → functions/Total-Occupants.md
-- **Total Prepay Allocations** — `[Class().FinancialProperty.TotalPrepayAllocations()]`; `[Tenant().Lease().TotalPrepayAllocations()]`; `[Property().TotalPrepayAllocations()]`; `[Tenant().TotalPrepayAllocations()]`; `[Unit().TotalPrepayAllocations()]` — This function displays the total value of prepayments and/or credits that are unapplied to charge(s) as of a specified date. → functions/Total-Prepay-Allocations.md
-- **Total Unit Allocations** — `[Tenant().Lease().Unit.TotalUnitAllocations()]` — This function displays the total value of all payment and prepay allocations for a specified period and/or specified charge or credit types for the unit of the tenant's selected lease. → functions/Total-Unit-Allocations.md
-- **Total Unit Default Security Deposit** — `[Unit().TotalUnitDefaultSecurityDeposit()]` — This function displays the total value of all unit-level security deposits, optionally for specified charge types, listed in the Default Security Deposits tile of the selected unit. → functions/Total-Unit-Default-Security-Deposit.md
-- **Unit Availability** — `[Unit().UnitAvailability()]` — This function displays if the selected unit is occupied or vacant as of the specified date. → functions/Unit-Availability.md
-- **Unit Image** — `[Unit().UnitImage()]` — This function displays the specified image of the selected unit based on the image type. → functions/Unit-Image.md
-- **Unit Recurring Charges** — `[Unit().UnitRecurringCharges()]` — This function displays the total value of recurring charges in effect for the unit on the specified date. → functions/Unit-Recurring-Charges.md
-- **Unit Rent Recurring Charges** — `[Unit().UnitRentRecurringCharges()]` — This function displays the total value of rent recurring charges in effect on the specified date for the selected unit. → functions/Unit-Rent-Recurring-Charges.md
-- **Unit Status Information** — `[Unit().UnitStatusInformation()]` — This function displays information on the selected unit's Unit Status tile. → functions/Unit-Status-Information.md
-- **Unit Status** — `[Unit().UnitStatus()]` — This function displays the unit status for the specified unit as of a specified date. → functions/Unit-Status.md
+- **Amenity** — `[Prospect().Amenity()]`; `[Unit().Amenity()]`; `[Property().Amenity()]`; `[Amenity("","Comment")]`; `[Amenity("","Name")]`; `[Amenity("","Price")]` — This function displays information about an amenity preferred by a tenant. → functions-a-c.md § "Amenity Function (Script)"
+- **Country** —  — We're excited about this new update, and documentation is on the way! Check back soon for help with this release. → functions-a-c.md § "Country Function (Script)"
+- **Days Vacant** — `[Unit().DaysVacant()]` — This function displays the number of days the unit has been vacant as of a given date or for a given date range. → functions-d-l.md § "Days Vacant Function (Script)"
+- **Encrypted Text User Defined Field** — `[Asset().UserDefinedField()]`; `[Class().Contact().UserDefinedField()]`; `[CurrentUser.UserDefinedField()]`; `[Class().Home().UserDefinedField()]`; `[Job().UserDefinedField()]`; `[Tenant().Lease().UserDefinedField()]` — This function displays the information entered for the specified user defined field with a field type of Encrypted Text selected. → functions-d-l.md § "Encrypted Text User Defined Field Function (Script)"
+- **History Count** — `[Asset().HistoryCount()]`; `[Tenant().Eviction().HistoryCount()]`; `[Class().Home().HistoryCount()]`; `[Job().HistoryCount()]`; `[Owner().HistoryCount()]`; `[OwnerProspect().HistoryCount()]` — This function displays the number of history/note items for the specified account based on the parameters selected. → functions-d-l.md § "History Count Function (Script)"
+- **Image Count** — `[Asset().ImageCount()]`; `[Class().FinancialProperty.ImageCount()]`; `[Class().Home().ImageCount()]`; `[Class().Marketing.ImageCount()]`; `[Property().ImageCount()]`; `[Unit().ImageCount()]` — This function displays the number of images for the entity, as shown on the Images tile. → functions-d-l.md § "Image Count Function (Script)"
+- **Image URL** — `[Asset().ImageURL()]`; `[Class().FinancialProperty.ImageURL()]`; `[Class().Home().ImageURL()]`; `[Class().Marketing.ImageURL()]`; `[Property().ImageURL()]`; `[Unit().ImageURL()]` — This function displays the web address of the selected image of the entity, as shown on the details page. → functions-d-l.md § "Image URL Function (Script)"
+- **Last Move Out** — `[Unit().LastMoveOut()]` — This function displays the last move-out date for the unit as entered in the Move Out Date column on the unit's Occupancy tile. → functions-d-l.md § "Last Move Out Function (Script)"
+- **Market Rent** — `[Asset().MarketRent]`; `[Class().FinancialProperty.MarketRent()]`; `[Class().Home().MarketRent]`; `[Property().MarketRent()]`; `[Unit().MarketRent()]` — This function displays the market rent as of a specified date for the selected unit. → functions-m-r.md § "Market Rent Function (Script)"
+- **Move In Count** — `[Unit().MoveInCount()]` — This function displays the number of move ins for the unit as entered in the Move In Date column on the unit Occupancy tile. → functions-m-r.md § "Move In Count Function (Script)"
+- **Move Out Count** — `[Unit().MoveOutCount()]` — This function displays the number of move outs for the unit as entered in the Move Out Date column on the unit Occupancy tile. → functions-m-r.md § "Move Out Count Function (Script)"
+- **Note** — `[Asset().History().Note()]`; `[Eviction().History().Note()]`; `[Class().Home().History().Note()]`; `[Job().History().Note()]`; `[Owner().History().Note()]`; `[OwnerProspect().History().Note()]` — The Note function displays information about a single history/note item on the selected entity. → functions-m-r.md § "Note Function (Script)"
+- **Security Deposit Charged** — `[Class().FinancialProperty.SecurityDepositCharged()]`; `[Owner().SecurityDepositCharged()]`; `[Owner().Partner().SecurityDepositCharged()]`; `[Class().PrimaryOwner.SecurityDepositCharged()]`; `[Property().SecurityDepositCharged()]`; `[Unit().SecurityDepositCharged()]` — This function displays the total amount of security deposit charges for the selected entity as of a specified date. → functions-s-z.md § "Security Deposit Charged Function (Script)"
+- **Security Deposit Held** — `[Class().FinancialProperty.SecurityDepositHeld()]`; `[Tenant().Lease().SecurityDepositHeld()]`; `[Owner().SecurityDepositHeld()]`; `[Owner().Partner().SecurityDepositHeld()]`; `[Class().PrimaryOwner.SecurityDepositHeld()]`; `[Property().SecurityDepositHeld()]` — This function displays the amount of the security deposits held by the management company for the selected entity as of a specified date and/or for a specified unit. → functions-s-z.md § "Security Deposit Held Function (Script)"
+- **Security Deposit Received** — `[Class().FinancialProperty.SecurityDepositReceived()]`; `[Owner().SecurityDepositReceived()]`; `[Owner().Partner().SecurityDepositReceived()]`; `[Class().PrimaryOwner.SecurityDepositReceived()]`; `[Property().SecurityDepositReceived()]`; `[Unit().SecurityDepositReceived()]` — This function displays the total amount of security deposits received for the selected entity as of a specified date. → functions-s-z.md § "Security Deposit Received Function (Script)"
+- **Security Deposit Refunded** — `[Class().FinancialProperty.SecurityDepositRefunded()]`; `[Owner().SecurityDepositRefunded()]`; `[Owner().Partner().SecurityDepositRefunded()]`; `[Class().PrimaryOwner.SecurityDepositRefunded()]`; `[Property().SecurityDepositRefunded()]`; `[Unit().SecurityDepositRefunded()]` — This function displays the total amount of the security deposits refunded for the selected entity as of a specified date. → functions-s-z.md § "Security Deposit Refunded Function (Script)"
+- **Set History Filter** — `[Asset().SetHistoryFilter()]`; `[Tenant().Eviction().SetHistoryFilter()]`; `[Class().Home().SetHistoryFilter()]`; `[Job().SetHistoryFilter()]`; `[Owner().SetHistoryFilter()]`; `[OwnerProspect().SetHistoryFilter()]` — This function filters history items associated with the selected entity based on the assigned parameter values. → functions-s-z.md § "Set History Filter Function (Script)"
+- **Total Accounts** — `[Unit().TotalAccounts()]` — This function displays the number of tenant accounts associated with the selected unit as of a specified date. → functions-s-z.md § "Total Accounts Function (Script)"
+- **Total Allocations** — `[Class().FinancialProperty.TotalAllocations()]`; `[Tenant().Lease().TotalAllocations()]`; `[Property().TotalAllocations()]`; `[Tenant().TotalAllocations()]`; `[Unit().TotalAllocations()]` — This function displays the total value of applied allocations for the specified class. → functions-s-z.md § "Total Allocations Function (Script)"
+- **Total Occupants** — `[Unit().TotalOccupants()]` — This function displays the total number of contacts for all tenants occupying the unit of the selected lease as of a specified date. → functions-s-z.md § "Total Occupants Function (Script)"
+- **Total Prepay Allocations** — `[Class().FinancialProperty.TotalPrepayAllocations()]`; `[Tenant().Lease().TotalPrepayAllocations()]`; `[Property().TotalPrepayAllocations()]`; `[Tenant().TotalPrepayAllocations()]`; `[Unit().TotalPrepayAllocations()]` — This function displays the total value of prepayments and/or credits that are unapplied to charge(s) as of a specified date. → functions-s-z.md § "Total Prepay Allocations Function (Script)"
+- **Total Unit Allocations** — `[Tenant().Lease().Unit.TotalUnitAllocations()]` — This function displays the total value of all payment and prepay allocations for a specified period and/or specified charge or credit types for the unit of the tenant's selected lease. → functions-s-z.md § "Total Unit Allocations Function (Script)"
+- **Total Unit Default Security Deposit** — `[Unit().TotalUnitDefaultSecurityDeposit()]` — This function displays the total value of all unit-level security deposits, optionally for specified charge types, listed in the Default Security Deposits tile of the selected unit. → functions-s-z.md § "Total Unit Default Security Deposit Function (Script)"
+- **Unit Availability** — `[Unit().UnitAvailability()]` — This function displays if the selected unit is occupied or vacant as of the specified date. → functions-s-z.md § "Unit Availability Function (Script)"
+- **Unit Image** — `[Unit().UnitImage()]` — This function displays the specified image of the selected unit based on the image type. → functions-s-z.md § "Unit Image Function (Script)"
+- **Unit Recurring Charges** — `[Unit().UnitRecurringCharges()]` — This function displays the total value of recurring charges in effect for the unit on the specified date. → functions-s-z.md § "Unit Recurring Charges Function (Script)"
+- **Unit Rent Recurring Charges** — `[Unit().UnitRentRecurringCharges()]` — This function displays the total value of rent recurring charges in effect on the specified date for the selected unit. → functions-s-z.md § "Unit Rent Recurring Charges Function (Script)"
+- **Unit Status Information** — `[Unit().UnitStatusInformation()]` — This function displays information on the selected unit's Unit Status tile. → functions-s-z.md § "Unit Status Information Function (Script)"
+- **Unit Status** — `[Unit().UnitStatus()]` — This function displays the unit status for the specified unit as of a specified date. → functions-s-z.md § "Unit Status Function (Script)"
 
 ## Classes
 
-- Address → classes/Address.md
-- Asset → classes/Asset.md
-- Contact-by-Type → classes/Contact-by-Type.md
-- Contact → classes/Contact.md
-- Current-User → classes/Current-User.md
-- Evictions → classes/Evictions.md
-- Expense-Adjustment → classes/Expense-Adjustment.md
-- Financial-Property → classes/Financial-Property.md
-- Home → classes/Home.md
-- Income-Verification → classes/Income-Verification.md
-- Insurance → classes/Insurance.md
-- Job → classes/Job.md
-- Lease → classes/Lease.md
-- Loan → classes/Loan.md
-- Marketing → classes/Marketing.md
-- Owner-Prospect → classes/Owner-Prospect.md
-- Owner → classes/Owner.md
-- Ownership → classes/Ownership.md
-- Partner → classes/Partner.md
-- Pet → classes/Pet.md
-- Phone-Number → classes/Phone-Number.md
-- Primary-Owner → classes/Primary-Owner.md
-- Property → classes/Property.md
-- Prospect → classes/Prospect.md
-- Renewal-Offer → classes/Renewal-Offer.md
-- Renewal → classes/Renewal.md
-- Rent-Quotes → classes/Rent-Quotes.md
-- Reservation → classes/Reservation.md
-- Screening → classes/Screening.md
-- Service-Manager → classes/Service-Manager.md
-- Stage → classes/Stage.md
-- System → classes/System.md
-- Tenant → classes/Tenant.md
-- Unit-Type → classes/Unit-Type.md
-- Unit → classes/Unit.md
-- Vendor → classes/Vendor.md
-- Violation → classes/Violation.md
+- Address → classes.md § "Address Class (Script)"
+- Asset → classes.md § "Asset Class (Script)"
+- Contact-by-Type → classes.md § "Contact by Type Class (Script)"
+- Contact → classes.md § "Contact Class (Script)"
+- Current-User → classes.md § "Current User Class (Script)"
+- Evictions → classes.md § "Eviction Class (Script)"
+- Expense-Adjustment → classes.md § "CAM Expense Adjustment Class (Script)"
+- Financial-Property → classes.md § "Financial Property Class (Script)"
+- Home → classes.md § "Home Class (Script)"
+- Income-Verification → classes.md § "Income Verification Class (Script)"
+- Insurance → classes.md § "Insurance Class (Scripting)"
+- Job → classes.md § "Job Class (Script)"
+- Lease → classes.md § "Lease Class (Script)"
+- Loan → classes.md § "Loan Class (Script)"
+- Marketing → classes.md § "Marketing Class (Script)"
+- Owner-Prospect → classes.md § "Owner Prospect Class (Script)"
+- Owner → classes.md § "Owner Class (Script)"
+- Ownership → classes.md § "Ownership Class (Script)"
+- Partner → classes.md § "Partner Class (Script)"
+- Pet → classes.md § "Pet Class (Script)"
+- Phone-Number → classes.md § "Phone Number Class (Script)"
+- Primary-Owner → classes.md § "Primary Owner Class (Script)"
+- Property → classes.md § "Property Class (Script)"
+- Prospect → classes.md § "Prospect Class (Script)"
+- Renewal-Offer → classes.md § "Renewal Offer Class (Script)"
+- Renewal → classes.md § "Renewal Class (Script)"
+- Rent-Quotes → classes.md § "Rent Quotes Class (Script)"
+- Reservation → classes.md § "Reservation Class (Script)"
+- Screening → classes.md § "Screening Class (Script)"
+- Service-Manager → classes.md § "Service Manager Class (Script)"
+- Stage → classes.md § "Stage Class (Script)"
+- System → classes.md § "System Class (Script)"
+- Tenant → classes.md § "Tenant Class (Script)"
+- Unit-Type → classes.md § "Unit Type Class (Script)"
+- Unit → classes.md § "Unit Class (Script)"
+- Vendor → classes.md § "Vendor Class (Script)"
+- Violation → classes.md § "Violation Class (Script)"

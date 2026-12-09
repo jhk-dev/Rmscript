@@ -14,13 +14,24 @@ under `references/`.
 ## How to work
 
 1. **Look things up and don't guess.** Function names, which classes support them, and parameter order
-   vary widely. Before writing or correcting a script, confirm every class and function against the references:
+   vary widely. Before writing or correcting a script, confirm every class and function:
    - `grep -i "<keyword>" references/function-index.md` finds a function, its valid
-     class paths (syntax), a one-line description and the detail page.
-   - Read `references/functions/<Name>.md` for parameter order, defaults, `$_` format variables and examples.
-   - Read `references/classes/<Class>.md` for what a class can reach, its ID/index/name parameters and child classes.
-   - `references/guide/Functions.md` is the full catalog. It has per-class notes, warnings and related preferences.
-   - Search the whole tree with `grep -ril "<term>" references/` when unsure.
+     class paths (syntax), a one-line description and where its full page is
+     (e.g. `→ functions-m-r.md § "Market Rent Function (Script)"`).
+   - Then grep that file for the page heading, e.g. `grep -n "^## Market Rent" references/functions-m-r.md`,
+     and read from that line on for parameters, defaults, `$_` format variables and examples.
+   - Class pages are in `references/classes.md` and index-order rules are in `references/indexing.md`.
+     Search everything with `grep -rn "<term>" references/`.
+   - **If the `references/` files aren't available** (some uploads sync only SKILL.md), fetch the
+     official pages directly. They're the same content:
+     - Function: `https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Functions/<Name-With-Hyphens>.htm`
+       (e.g. `Total-Charged.htm`, `Date-Add.htm`, `If.htm`)
+     - Class: `https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Class/<Name>.htm` (e.g. `Tenant.htm`, `Unit-Type.htm`)
+     - Indexing: `https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Index/<Class>.htm`
+     - Catalogs: `.../Scripts/Functions.htm` (all functions with class syntax), `.../Scripts/Classes.htm`,
+       `.../Scripts/System-Variables.htm`, `.../Scripts/Scripting.htm`, `.../Scripts/Functions-Tool-Specific.htm`
+     - Tool-specific: `.../Scripts/Apply-Now.htm`, `Late-Fee-Posting.htm`, `Metered-Utilities-Plus.htm`,
+       `Surveys.htm`, `Web-Service.htm`, `Amenity-Reservation-Request.htm`, `Architectural-Request.htm`
 2. **Know the context (the assumed class).** Ask or infer where the script will run: a tenant letter, a
    property letter, Report Writer, an automated notification, a UDF and so on. The template type
    sets the default parent class. (See "Assumed classes" below.)
@@ -34,17 +45,17 @@ under `references/`.
 
 | Path | Contents |
 |---|---|
-| `references/function-index.md` | One line per function (≈680): name, syntax by class, description, detail-page link. **Start here.** |
-| `references/guide/Scripting.md` | Language fundamentals: structure, classes, IDs, indexes, names, parameters, variables |
-| `references/guide/Classes.md` | All classes with their valid parent→child paths |
-| `references/guide/Functions.md` | Complete function catalog (large: grep it, don't read it whole) |
-| `references/guide/Functions-Tool-Specific.md` | Catalog of tool-specific functions |
-| `references/guide/System-Variables.md` | `$_` system variables (Report Writer and per-function format variables) |
-| `references/guide/Orion-Script-Assistant.md` | The AI script assistant built into Script Builder |
-| `references/classes/*.md` | 36 class pages (Tenant, Lease, Unit, Property, Owner, Vendor, ServiceManager, …) |
-| `references/functions/*.md` | ~270 detailed function pages (parameters, operators, examples) |
-| `references/indexing/*.md` | How each child class is indexed (order of index 0, 1, 2…) |
-| `references/tool-specific/*.md` | Apply Now, Amenity Reservation Request, Architectural Request, Late Fee Posting, Metered Utilities Plus, Surveys, Web Service (online applications) |
+| `references/function-index.md` | One line per function (≈680): name, syntax by class, description, where its full page is. **Start here.** |
+| `references/functions-a-c.md`, `-d-l`, `-m-r`, `-s-z` | ~270 detailed function pages (parameters, operators, examples), one `## <Name> Function (Script)` section each |
+| `references/classes.md` | 36 class pages (Tenant, Lease, Unit, Property, Owner, Vendor, ServiceManager, …) |
+| `references/indexing.md` | How each child class is indexed (order of index 0, 1, 2…) |
+| `references/tool-specific.md` | Apply Now, Amenity Reservation Request, Architectural Request, Late Fee Posting, Metered Utilities Plus, Surveys, Web Service (online applications) |
+| `references/guide-Scripting.md` | Language fundamentals: structure, classes, IDs, indexes, names, parameters, variables |
+| `references/guide-Classes.md` | All classes with their valid parent→child paths |
+| `references/guide-Functions.md` | Complete function catalog (large: grep it, don't read it whole) |
+| `references/guide-Functions-Tool-Specific.md` | Catalog of tool-specific functions |
+| `references/guide-System-Variables.md` | `$_` system variables (Report Writer and per-function format variables) |
+| `references/guide-Orion-Script-Assistant.md` | The AI script assistant built into Script Builder |
 
 ## Language cheat sheet (summarized from the docs)
 
@@ -84,7 +95,7 @@ Functions can be nested as parameters. **Do not quote** them, or they're read as
 
 **Variables.** `$name` user variables must be initialized. Don't quote a variable when you use it.
 System variables start with `$_` (`$_asof`, `$_createdate`, `$_proplist` in Report Writer, plus
-per-function format variables like `$_Amount` and `$_ChargeType`). See `guide/System-Variables.md`.
+per-function format variables like `$_Amount` and `$_ChargeType`). See `references/guide-System-Variables.md`.
 A script outputs the value of its last statement. End with `""` to set a variable silently:
 ```
 [$chargetype="RC" ; ""]
@@ -120,12 +131,12 @@ Check exact names in `function-index.md`. Some docs names differ from the callab
 **List functions with Format strings.** Many `…List`/`History`/`Charges` functions take a Format
 parameter that uses `$_` variables and the escapes `\n` and `\t`, e.g.
 `"\n$_ChargeType\t$_Amount\t$_FromDate\t$_ToDate\t$_Comment"`. The variables available
-are listed on each function's page and in `guide/System-Variables.md`.
+are listed on each function's page and in `references/guide-System-Variables.md`.
 
 ## Answer style
 
 - Return scripts in fenced code blocks, exactly as they'd be pasted into Script Builder.
 - State the assumed template type or parent class and any placeholders to replace, such as charge types or UDF names.
 - When a function supports several classes, make sure the class path you use is one listed for it.
-- Cite the reference page you relied on (e.g. `references/functions/Total-Charged.md`). The source URL
-  is in the first line of every reference file.
+- Cite the reference page you relied on (e.g. `references/functions-s-z.md`, section "Total Charged"). Each page section
+  starts with a `Source:` URL you can give the user.

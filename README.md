@@ -16,17 +16,24 @@ Markdown. Every file keeps its source URL on line 1.
 | Detailed function pages | 270 |
 | Indexing pages | 11 |
 | Tool-specific function pages | 7 |
-| Function index (one line per function, with syntax and links) | ~680 entries |
+| Function index (one line per function, with syntax and where its page is) | ~680 entries |
+
+The pages are merged into 14 Markdown files so that skill uploads sync reliably.
+SKILL.md also lists the official help-site URLs in case the reference files are missing.
 
 ## Layout
 
 ```
 .claude-plugin/plugin.json          plugin manifest
-.claude-plugin/marketplace.json     lets this folder or repo act as a plugin marketplace
+.claude-plugin/marketplace.json     lets this repo act as a plugin marketplace
 skills/rent-manager-scripting/
   SKILL.md                          workflow, language cheat sheet, reference map
-  references/                       scraped docs (guide, classes, functions, indexing, tool-specific)
-  references/function-index.md      greppable index of every function
+  references/function-index.md      greppable index of every function (start here)
+  references/functions-*.md         function pages, A–C / D–L / M–R / S–Z
+  references/classes.md             class pages
+  references/indexing.md            index-order rules per class
+  references/tool-specific.md       Apply Now, Late Fee Posting, MU-Plus, Surveys, Web Service, …
+  references/guide-*.md             overview, catalogs, system variables
 tools/refresh.sh                    re-scrape and rebuild the references when the docs change
 ```
 
@@ -44,7 +51,7 @@ For a local folder, use `/plugin marketplace add ./rent-manager-scripting`.
 **Claude Code, as a standalone skill.** Copy `skills/rent-manager-scripting` to
 `~/.claude/skills/` (for a personal skill) or `<project>/.claude/skills/` (for a project skill).
 
-**Claude.ai or the Claude desktop app.** Upload `rent-manager-scripting-skill.zip` under
+**Claude.ai or the Claude desktop app.** Upload `rent-manager-scripting-skill.zip` (the whole zip, not SKILL.md on its own) under
 Settings → Capabilities → Skills.
 
 ## Usage

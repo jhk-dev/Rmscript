@@ -14,4 +14,7 @@ cp "$M"/{Scripting,Classes,Functions,Functions-Tool-Specific,System-Variables,Or
 cp "$M"/Class/*.md "$S/classes/"; cp "$M"/Functions/*.md "$S/functions/"; cp "$M"/Index/*.md "$S/indexing/"
 for f in "$M"/*.md; do case "$(basename "$f")" in Scripting.md|Classes.md|Functions.md|Functions-Tool-Specific.md|System-Variables.md|Orion-Script-Assistant.md) ;; *) cp "$f" "$S/tool-specific/";; esac; done
 python3 -I "$ROOT/tools/index.py" "$S"
+python3 -I "$ROOT/tools/bundle.py" "$S"
+for f in "$S"/guide/*.md; do mv "$f" "$S/guide-$(basename "$f")"; done; rmdir "$S/guide"
+sed -i 's#guide/#guide-#g' "$S/function-index.md"
 echo "Refreshed $(find "$S" -name '*.md' | wc -l) reference files"
