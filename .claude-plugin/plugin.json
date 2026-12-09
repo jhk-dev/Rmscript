@@ -1,0 +1,6 @@
+{
+  "name": "rent-manager-scripting",
+  "version": "1.0.0",
+  "description": "Write, explain and debug Rent Manager (RMX) scripts for letter templates, Report Writer, automated notifications and Script Builder. Bundles the full Rent Manager Express scripting docs (classes, ~680 functions, indexing, system variables, tool-specific functions).",
+  "keywords": ["rent-manager", "rmx", "scripting", "property-management", "letter-templates", "report-writer"]
+}

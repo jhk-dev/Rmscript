@@ -1,0 +1,14 @@
+{
+  "name": "rent-manager-tools",
+  "owner": {
+    "name": "rent-manager-scripting maintainers"
+  },
+  "plugins": [
+    {
+      "name": "rent-manager-scripting",
+      "source": "./",
+      "description": "Rent Manager scripting skill with the complete scraped scripting reference."
+    }
+  ],
+  "description": "Claude skills for Rent Manager (RMX) property-management software."
+}
