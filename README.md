@@ -32,10 +32,10 @@ tools/refresh.sh                    re-scrape and rebuild the references when th
 
 ## Install
 
-**Claude Code, as a plugin.** Push this folder to a git repo, then:
+**Claude Code, as a plugin:**
 
 ```
-/plugin marketplace add <your-github-user>/rent-manager-scripting
+/plugin marketplace add jhk-dev/rmscript
 /plugin install rent-manager-scripting@rent-manager-tools
 ```
 
